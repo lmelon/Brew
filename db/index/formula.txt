@@ -3739,6 +3739,7 @@ mariadb@10.6
 mariadb@10.7
 mariadb@10.8
 mariadb@10.9
+mariadb@11.0
 markdown
 markdown-toc
 markdownlint-cli
