@@ -654,6 +654,7 @@ cargo-crev
 cargo-deny
 cargo-depgraph
 cargo-deps
+cargo-docset
 cargo-edit
 cargo-generate
 cargo-instruments
@@ -1128,6 +1129,8 @@ cweb
 cxgo
 cxxopts
 cxxtest
+cyclonedx-gomod
+cyclonedx-python
 cycode
 cypher-shell
 cyrus-sasl
@@ -3855,6 +3858,7 @@ metis
 metricbeat
 metview
 mfcuk
+mfem
 mfoc
 mfterm
 mftrace
@@ -4954,6 +4958,7 @@ pyqt@5
 pyright
 pyside
 pyside@2
+pyspelling
 pystring
 python-build
 python-certifi
@@ -6385,6 +6390,7 @@ vulkan-extensionlayer
 vulkan-headers
 vulkan-loader
 vulkan-tools
+vulkan-utility-libraries
 vulkan-validationlayers
 vultr
 vulture
