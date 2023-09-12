@@ -171,6 +171,7 @@ apophenia
 app-engine-python
 apparix
 appium
+apprise
 appscale-tools
 appstream-glib
 apr
@@ -2237,6 +2238,7 @@ got
 gotags
 gotests
 gotestsum
+gotestwaf
 gotify
 goto
 gotop
@@ -5796,6 +5798,7 @@ superlu
 supermodel
 supertux
 supervisor
+surelog
 surfraw
 suricata
 svg2pdf
