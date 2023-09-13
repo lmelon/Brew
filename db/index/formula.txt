@@ -785,6 +785,7 @@ check
 check-jsonschema
 check_postgres
 checkbashisms
+checkdmarc
 checkmake
 checkov
 checkstyle
