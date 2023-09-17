@@ -461,6 +461,7 @@ binkd
 binutils
 binwalk
 bioawk
+biome
 bioperl
 biosig
 bison
@@ -557,7 +558,6 @@ bsdconv
 bsdiff
 bsdmake
 bsdsfv
-bsponmpi
 btfs
 btop
 btparse
@@ -952,6 +952,7 @@ colima
 collada-dom
 collectd
 collector-sidecar
+colmap
 color-code
 colordiff
 colormake
@@ -1327,7 +1328,6 @@ docker-gen
 docker-ls
 docker-machine
 docker-machine-completion
-docker-machine-driver-hyperkit
 docker-machine-driver-vmware
 docker-machine-driver-vultr
 docker-machine-nfs
@@ -1366,6 +1366,7 @@ double-conversion
 doublecpp
 doubledown
 dovecot
+dovi_tool
 doxygen
 doxymacs
 dpkg
@@ -2399,7 +2400,6 @@ handbrake
 hapi-fhir-cli
 haproxy
 harbour
-hardlink
 harfbuzz
 haruhi-dl
 has
@@ -2681,7 +2681,6 @@ ircd-irc2
 ircii
 ired
 iredis
-ironcli
 irrlicht
 irrtoolset
 irssi
@@ -2873,7 +2872,6 @@ keptn
 kepubify
 kerl
 kertish-dfs
-kestrel
 kettle
 keychain
 keydb
@@ -3214,7 +3212,6 @@ libgphoto2
 libgr
 libgrape-lite
 libgrapheme
-libgraphqlparser
 libgsf
 libgsm
 libgtop
@@ -3957,10 +3954,10 @@ mockery
 mockolo
 mockserver
 moco
-modd
 modgit
 modman
 mods
+modsecurity
 modules
 moe
 mogenerator
@@ -4055,6 +4052,7 @@ msmtp
 mspdebug
 mstch
 mt32emu
+mtbl
 mtoc
 mtools
 mtr
@@ -4477,6 +4475,7 @@ oras
 orbiton
 orc
 orc-tools
+orcania
 ord
 orgalorg
 organize-tool
@@ -4814,6 +4813,7 @@ postgresql@12
 postgresql@13
 postgresql@14
 postgresql@15
+postgresql@16
 postgrest
 potrace
 povray
@@ -5129,6 +5129,7 @@ rebar3
 recode
 recon-ng
 recoverjpeg
+recoverpy
 recutils
 red-tldr
 redex
@@ -6311,7 +6312,6 @@ vercel-cli
 verilator
 vermin
 verovio
-vert
 vert.x
 vespa-cli
 vf
@@ -6444,6 +6444,7 @@ wdfs
 wdiff
 weasyprint
 weaver
+web-ext
 web100clt
 webalizer
 webarchiver
@@ -6676,6 +6677,7 @@ yazi
 yazpp
 yconalyzer
 ydcv
+yder
 ydiff
 yelp-tools
 yetris
