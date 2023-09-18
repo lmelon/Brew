@@ -6193,6 +6193,7 @@ udp2raw-multiplatform
 udptunnel
 udpxy
 udunits
+uffizzi
 ufraw
 uftp
 uftrace
