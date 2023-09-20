@@ -3236,6 +3236,7 @@ libidn2
 libilbc
 libimagequant
 libimobiledevice
+libimobiledevice-glue
 libint
 libiodbc
 libiptcdata
