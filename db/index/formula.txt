@@ -2433,6 +2433,7 @@ hebcal
 heimdal
 heksa
 helib
+helidon
 helix
 hello
 helm
@@ -3264,6 +3265,7 @@ liblxi
 liblzf
 libmaa
 libmagic
+libmapper
 libmarpa
 libmatio
 libmatroska
@@ -5866,6 +5868,7 @@ taglib
 tagref
 tailor
 tailscale
+tailwindcss
 tailwindcss-language-server
 takt
 taktuk
