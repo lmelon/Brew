@@ -643,6 +643,7 @@ canfigger
 cap-completion
 capnp
 capstone
+caracal
 cargo-about
 cargo-all-features
 cargo-audit
@@ -1961,6 +1962,7 @@ gffread
 gflags
 gfold
 gforth
+ggshield
 gh
 ghc
 ghc@8.10
@@ -2648,6 +2650,7 @@ internetarchive
 intltool
 inxi
 io
+iocextract
 ioctl
 iodine
 ioke
@@ -3008,6 +3011,7 @@ lcs
 ld-find-code-refs
 ldapvi
 ldc
+ldeep
 ldid
 ldid-procursus
 ldns
@@ -4284,6 +4288,7 @@ nudoku
 nuget
 num-utils
 numactl
+numbat
 numcpp
 numdiff
 numpy
@@ -5005,6 +5010,7 @@ pywhat
 pyyaml
 q
 qalculate-gtk
+qalculate-qt
 qbe
 qbs
 qca
@@ -5699,6 +5705,7 @@ sqlmap
 sqlpage
 sqlparse
 sqls
+sqlsmith
 sqlx-cli
 sqoop
 sqsmover
