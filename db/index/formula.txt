@@ -365,6 +365,7 @@ ballerina
 bam
 bamtools
 bandcamp-dl
+bandicoot
 bandit
 bandwhich
 baobab
@@ -534,6 +535,7 @@ bower
 bowtie2
 box2d
 boxes
+bozohttpd
 bpm-tools
 bpython
 bpytop
@@ -5568,6 +5570,7 @@ smartdns
 smartmontools
 smartypants
 smimesign
+smlfmt
 smlpkg
 smpeg
 smpeg2
@@ -6111,6 +6114,7 @@ trader
 traefik
 traefik@1
 trafficserver
+trafilatura
 trafshow
 traildb
 trailscraper
