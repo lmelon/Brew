@@ -1243,6 +1243,7 @@ devtodo
 dex
 dex2jar
 dexter
+dezoomify-rs
 dfc
 dfix
 dfmt
@@ -1972,6 +1973,7 @@ ghc@8.10
 ghc@8.6
 ghc@8.8
 ghc@9.2
+ghc@9.4
 ghcup
 ghex
 ghi
@@ -4984,6 +4986,7 @@ python-click
 python-cryptography
 python-flit-core
 python-gdbm@3.11
+python-gdbm@3.12
 python-launcher
 python-lsp-server
 python-lxml
@@ -4995,15 +4998,18 @@ python-pycurl
 python-pyparsing
 python-pyproject-hooks
 python-pytz
+python-setuptools
 python-tabulate
 python-tk@3.10
 python-tk@3.11
+python-tk@3.12
 python-tk@3.9
 python-toml
 python-typing-extensions
 python-yq
 python@3.10
 python@3.11
+python@3.12
 python@3.7
 python@3.8
 python@3.9
