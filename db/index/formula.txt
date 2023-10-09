@@ -390,6 +390,7 @@ bash_unit
 bashate
 bashdb
 bashish
+bashunit
 basis_universal
 bastet
 bat
@@ -2627,6 +2628,7 @@ immudb
 imposm3
 inadyn
 include-what-you-use
+incus
 indicators
 inetutils
 infer
@@ -4192,6 +4194,7 @@ nethack
 nethacked
 nethogs
 netlify-cli
+netlistsvg
 netmask
 netpbm
 netperf
@@ -4980,6 +4983,7 @@ pyside
 pyside@2
 pyspelling
 pystring
+python-argcomplete
 python-build
 python-certifi
 python-click
