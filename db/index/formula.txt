@@ -2844,6 +2844,7 @@ juman
 jumanpp
 jump
 jupp
+jupyter-r
 jupyterlab
 just
 jvgrep
@@ -4998,6 +4999,7 @@ python-markdown
 python-markupsafe
 python-mutagen
 python-packaging
+python-psutil
 python-pycurl
 python-pyparsing
 python-pyproject-hooks
