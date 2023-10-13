@@ -745,6 +745,7 @@ certstrap
 ceylon
 cf
 cf-tool
+cf2tf
 cf4ocl
 cfengine
 cffi
@@ -770,6 +771,7 @@ cgvg
 chadwick
 chafa
 chain-bench
+chainloop-cli
 chaiscript
 chakra
 chalk-cli
@@ -900,6 +902,7 @@ cloudiscovery
 cloudlist
 cloudpan189-go
 cloudprober
+cloudsplaining
 clozure-cl
 clp
 clpbar
@@ -2242,6 +2245,7 @@ goredo
 goreleaser
 goreman
 gosec
+gossip
 gost
 gostatic
 gosu
@@ -2868,6 +2872,7 @@ kamel
 kanif
 kapacitor
 karchive
+karmadactl
 karn
 katago
 katana
@@ -3139,6 +3144,7 @@ libdc1394
 libdca
 libde265
 libdeflate
+libdicom
 libdill
 libdiscid
 libdivecomputer
@@ -3853,6 +3859,7 @@ memcached
 memcacheq
 memtester
 menhir
+mentat
 mercurial
 mercury
 mergelog
@@ -4475,6 +4482,7 @@ openssl@3.0
 openstackclient
 opensubdiv
 opentelemetry-cpp
+opentofu
 opentracing-cpp
 opentsdb
 openttd
@@ -5338,6 +5346,7 @@ s3scanner
 s4cmd
 s6
 sad
+saf-cli
 safe-rm
 safeint
 sagittarius-scheme
@@ -6548,6 +6557,7 @@ wordgrinder
 wordle
 wordnet
 wordplay
+wormhole-william
 wownero
 wp-cli
 wp-cli-completion
