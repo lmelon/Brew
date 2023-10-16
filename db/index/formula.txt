@@ -1271,6 +1271,7 @@ diction
 diesel
 diff-pdf
 diff-so-fancy
+diffoci
 diffoscope
 diffr
 diffstat
@@ -1345,6 +1346,7 @@ docker-machine-parallels
 docker-slim
 docker-squash
 dockerize
+dockly
 dockutil
 dockviz
 dockward
@@ -2282,6 +2284,7 @@ gpsbabel
 gpsd
 gpsim
 gptfdisk
+gptline
 gptsync
 gputils
 gpx
@@ -2470,6 +2473,7 @@ hey
 hfstospell
 hfsutils
 hg-fast-export
+hickory-dns
 hicolor-icon-theme
 hidapi
 highlight
@@ -3326,6 +3330,7 @@ libnfnetlink
 libnfs
 libnftnl
 libnghttp2
+libnghttp3
 libngspice
 libnice
 libnids
@@ -4318,6 +4323,7 @@ nuxeo
 nvc
 nvchecker
 nvi
+nvimpager
 nvm
 nwchem
 nxengine
@@ -6169,7 +6175,6 @@ truffle
 trufflehog
 trunk
 trurl
-trust-dns
 trzsz
 trzsz-go
 trzsz-ssh
