@@ -1202,6 +1202,7 @@ dcled
 dcm2niix
 dcmtk
 dcos-cli
+dcp
 dcraw
 ddate
 ddcctl
@@ -1472,6 +1473,7 @@ easy-rsa
 easy-tag
 easyengine
 easyrpg-player
+eatmemory
 ebook-tools
 ebook2cw
 ec2-ami-tools
