@@ -397,7 +397,6 @@ bat
 bat-extras
 batik
 bats-core
-bazaar
 bazarr
 bazel
 bazel-diff
@@ -599,14 +598,6 @@ byobu
 byteman
 bzip2
 bzip3
-bzr-builder
-bzr-colo
-bzr-externals
-bzr-extmerge
-bzr-rewrite
-bzr-upload
-bzr-xmloutput
-bzrtools
 bzt
 c
 c-ares
