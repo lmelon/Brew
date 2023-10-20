@@ -1010,7 +1010,6 @@ coturn
 couchbase-shell
 couchdb
 couchdb-lucene
-couchpotatoserver
 countdown
 counterfeiter
 counts
@@ -1324,13 +1323,11 @@ docker-buildx
 docker-clean
 docker-completion
 docker-compose
-docker-compose-completion
 docker-credential-helper
 docker-credential-helper-ecr
 docker-gen
 docker-ls
 docker-machine
-docker-machine-completion
 docker-machine-driver-vmware
 docker-machine-driver-vultr
 docker-machine-nfs
@@ -2186,7 +2183,6 @@ go-jsonnet
 go-md2man
 go-statik
 go-task
-go@1.15
 go@1.16
 go@1.17
 go@1.18
@@ -3173,7 +3169,6 @@ libetonyek
 libetpan
 libev
 libevent
-libevhtp
 libewf
 libexif
 libexosip
@@ -4035,7 +4030,6 @@ mpd
 mpdas
 mpdecimal
 mpdscribble
-mpdviz
 mpegdemux
 mpfi
 mpfr
@@ -4704,7 +4698,6 @@ php@7.4
 php@8.0
 php@8.1
 phpbrew
-phplint
 phpmd
 phpmyadmin
 phpstan
@@ -4966,7 +4959,6 @@ pyenv-ccache
 pyenv-pip-migrate
 pyenv-virtualenv
 pyenv-virtualenvwrapper
-pyenv-which-ext
 pyflow
 pygit2
 pygitup
@@ -5285,8 +5277,6 @@ rrdtool
 rsc_2fa
 rslint
 rsnapshot
-rssh
-rsstail
 rst-lint
 rswift
 rsync
@@ -5734,7 +5724,6 @@ sqlparse
 sqls
 sqlsmith
 sqlx-cli
-sqoop
 sqsmover
 sqtop
 squashfs
@@ -5832,7 +5821,6 @@ subfinder
 subliminal
 subnetcalc
 subversion
-subversion@1.8
 suil
 suite-sparse
 sundials
@@ -5876,7 +5864,6 @@ switch-lan-play
 switchaudio-osx
 sword
 swtpm
-sxiv
 syck
 syft
 sylpheed
