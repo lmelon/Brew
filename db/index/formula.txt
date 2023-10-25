@@ -344,6 +344,7 @@ awsume
 awsweeper
 axel
 azcopy
+azion-cli
 aztfexport
 azure-cli
 azure-storage-cpp
@@ -357,6 +358,7 @@ babl
 backupninja
 bacon
 bacula-fd
+badkeys
 bagit
 baidupcs-go
 balena-cli
@@ -2398,6 +2400,7 @@ h3
 hackrf
 hadolint
 hadoop
+haiti
 halibut
 halide
 hamlib
@@ -5612,6 +5615,7 @@ snowflake
 snownews
 snowpack
 sntop
+snyk-cli
 snzip
 so
 soapyrtlsdr
@@ -5745,6 +5749,7 @@ sse2neon
 ssed
 ssh-audit
 ssh-copy-id
+ssh-mitm
 ssh-permit-a38
 ssh-vault
 sshfs
@@ -6028,6 +6033,7 @@ theora
 thors-serializer
 thrax
 threadweaver
+three-body
 threemux
 thrift
 thrift@0.9
@@ -6618,6 +6624,7 @@ xdot
 xdotool
 xdpyinfo
 xe
+xeol
 xerces-c
 xfig
 xgboost
@@ -6765,6 +6772,7 @@ zinit
 zint
 zip
 zita-convolver
+zix
 zk
 zlib
 zlib-ng
