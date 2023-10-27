@@ -14,6 +14,7 @@ abcmidi
 abduco
 abi-compliance-checker
 abi-dumper
+abi3audit
 abnfgen
 abook
 abricate
@@ -282,6 +283,7 @@ aubio
 audacious
 audiofile
 auditbeat
+auditwheel
 augeas
 augustus
 aurora
@@ -344,7 +346,7 @@ awsume
 awsweeper
 axel
 azcopy
-azion-cli
+azion
 aztfexport
 azure-cli
 azure-storage-cpp
@@ -507,6 +509,7 @@ bmake
 bmon
 bnd
 bnfc
+bob
 bochs
 bogofilter
 bombadillo
@@ -2147,7 +2150,6 @@ gnome-themes-extra
 gnu-apl
 gnu-barcode
 gnu-chess
-gnu-cobol
 gnu-complexity
 gnu-getopt
 gnu-go
@@ -2161,6 +2163,7 @@ gnu-time
 gnu-typist
 gnu-units
 gnu-which
+gnucobol
 gnumeric
 gnunet
 gnupg
@@ -2250,6 +2253,7 @@ gotestwaf
 gotify
 goto
 gotop
+gotpm
 gource
 govc
 govendor
@@ -4566,6 +4570,7 @@ paket
 pam-reattach
 pam-u2f
 pam_yubico
+pan
 pandemics
 pandoc
 pandoc-crossref
@@ -4620,6 +4625,7 @@ pcapplusplus
 pcb
 pcb2gcode
 pce
+pciutils
 pcl
 pcp
 pcre
@@ -5180,6 +5186,7 @@ regina-rexx
 regipy
 regldg
 regula
+rekor-cli
 release-it
 rem
 remake
@@ -5522,6 +5529,7 @@ sift
 signal-cli
 signify-osx
 sigrok-cli
+sigstore
 sile
 silicon
 silk
@@ -5754,6 +5762,7 @@ ssh-permit-a38
 ssh-vault
 sshfs
 sshguard
+sshportal
 sshs
 sshtrix
 sshuttle
@@ -5948,7 +5957,6 @@ tea
 tealdeer
 teapot
 tectonic
-tee-clc
 teem
 teensy_loader_cli
 teip
@@ -6433,6 +6441,7 @@ vulkan-loader
 vulkan-tools
 vulkan-utility-libraries
 vulkan-validationlayers
+vulsio-gost
 vultr
 vulture
 vunnel
