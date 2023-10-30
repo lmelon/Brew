@@ -4613,6 +4613,7 @@ passpie
 passwdqc
 pastebinit
 pastel
+patch-package
 patchelf
 patchutils
 pax
