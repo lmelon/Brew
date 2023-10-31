@@ -2634,6 +2634,7 @@ imgdiff
 imgproxy
 imgur-screenshot
 imlib2
+immer
 immortal
 immudb
 imposm3
@@ -4801,6 +4802,7 @@ plzip
 pmccabe
 pmd
 pmdmini
+pmix
 pms
 pmtiles
 pnetcdf
@@ -5535,6 +5537,7 @@ sickchill
 sickle
 siege
 sift
+sigma-cli
 signal-cli
 signify-osx
 sigrok-cli
@@ -6835,6 +6838,7 @@ zssh
 zstd
 zsxd
 zsync
+zug
 zurl
 zx
 zxcc
