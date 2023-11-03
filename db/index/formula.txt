@@ -1156,6 +1156,7 @@ daemonlogger
 daemontools
 dafny
 dagger
+daktilo
 dante
 daq
 dar
@@ -1230,6 +1231,7 @@ dep
 dependency-check
 deployer
 depqbf
+der-ascii
 derby
 desk
 desktop-file-utils
@@ -2098,6 +2100,7 @@ gitql
 gitsign
 gitslave
 gitter-cli
+gittuf
 gitui
 gitup
 gitversion
@@ -2996,6 +2999,7 @@ lab
 lablgtk
 lacework-cli
 ladspa-sdk
+lager
 lame
 lammps
 languagetool
@@ -3989,6 +3993,7 @@ modgit
 modman
 mods
 modsecurity
+modsurfer
 modules
 moe
 mogenerator
@@ -5135,6 +5140,7 @@ rasqal
 ratfor
 rats
 rav1e
+raven
 rawgl
 raxml-ng
 raylib
@@ -5190,6 +5196,7 @@ redo
 redpen
 redshift
 redstore
+redwax-tool
 reg
 regex-opt
 regina-rexx
@@ -5920,6 +5927,7 @@ taglib
 tagref
 tailor
 tailscale
+tailspin
 tailwindcss
 tailwindcss-language-server
 takt
@@ -6091,6 +6099,7 @@ tkdiff
 tkey-ssh-agent
 tl-expected
 tldr
+tlrc
 tlsx
 tlx
 tm
