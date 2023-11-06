@@ -162,6 +162,7 @@ apib
 apibuilder-cli
 apidoc
 apify-cli
+apkleaks
 apko
 apktool
 apm-bash-completion
@@ -289,6 +290,7 @@ augustus
 aurora
 austin
 authoscope
+authz0
 autobench
 autocannon
 autocode
@@ -372,6 +374,7 @@ bandcamp-dl
 bandicoot
 bandit
 bandwhich
+bao
 baobab
 bar
 bareos-client
@@ -3277,6 +3280,7 @@ libiscsi
 libisofs
 libjcat
 libjson-rpc-cpp
+libjuice
 libjwt
 libkate
 libkeccak
@@ -3422,6 +3426,7 @@ librsvg
 librsync
 librtlsdr
 librttopo
+libsail
 libsais
 libsamplerate
 libsass
@@ -3950,7 +3955,6 @@ miruo
 mist-cli
 mit-scheme
 mitie
-mitmproxy
 mix-completion
 mjml
 mjpegtools
@@ -5016,12 +5020,14 @@ python-build
 python-certifi
 python-click
 python-cryptography
+python-docopt
 python-flit-core
 python-gdbm@3.11
 python-gdbm@3.12
 python-launcher
 python-lsp-server
 python-lxml
+python-mako
 python-markdown
 python-markupsafe
 python-mutagen
@@ -5414,6 +5420,7 @@ schema-evolution-manager
 schemathesis
 scheme48
 schroedinger
+scikit-image
 scilla
 scip
 scipy
