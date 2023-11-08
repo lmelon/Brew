@@ -71,6 +71,7 @@ aichat
 aicommits
 aida-header
 aide
+ain
 aircrack-ng
 airshare
 airspy
@@ -87,6 +88,7 @@ alerter
 alexjs
 algernon
 algol68g
+ali
 aliddns
 align
 aliyun-cli
@@ -175,6 +177,7 @@ apparix
 appium
 apprise
 appscale-tools
+appstream
 appstream-glib
 apr
 apr-util
@@ -516,6 +519,7 @@ bob
 bochs
 bogofilter
 bombadillo
+bomber
 bond
 bonnie++
 bookloupe
@@ -1271,6 +1275,7 @@ dhex
 di
 dialog
 diamond
+dicebear
 diceware
 dict
 diction
@@ -2315,6 +2320,7 @@ graphene
 graphicsmagick
 graphite2
 graphql-cli
+graphqlviz
 graphqurl
 graphqxl
 graphviz
@@ -3864,6 +3870,7 @@ mecab-unidic
 mecab-unidic-extended
 media-info
 mediaconch
+mediamtx
 mednafen
 medusa
 meek
@@ -4280,6 +4287,7 @@ node_exporter
 nodebrew
 nodeenv
 nodenv
+noir
 nomad
 nomino
 nopoll
@@ -4518,6 +4526,7 @@ oq
 or-tools
 oras
 orbiton
+orbuculum
 orc
 orc-tools
 orcania
@@ -4733,6 +4742,7 @@ phpmyadmin
 phpstan
 phpunit
 phrase-cli
+phylum-cli
 physfs
 pianobar
 pianod
@@ -5206,6 +5216,7 @@ redshift
 redstore
 redwax-tool
 reg
+regclient
 regex-opt
 regina-rexx
 regipy
