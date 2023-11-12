@@ -543,6 +543,7 @@ bossa
 botan
 botan@2
 bottom
+bounceback
 bower
 bowtie2
 box2d
@@ -777,6 +778,7 @@ chadwick
 chafa
 chain-bench
 chainloop-cli
+chainsaw
 chaiscript
 chakra
 chalk-cli
@@ -868,6 +870,7 @@ clfft
 clhep
 cli11
 cli53
+cliam
 clib
 click
 clickhouse-cpp
@@ -1846,6 +1849,7 @@ frei0r
 fribidi
 frobtads
 frotz
+frozen
 frpc
 frps
 frugal
@@ -1990,6 +1994,7 @@ ghc@8.6
 ghc@8.8
 ghc@9.2
 ghc@9.4
+ghc@9.6
 ghcup
 ghex
 ghi
@@ -4733,7 +4738,6 @@ php
 php-code-sniffer
 php-cs-fixer
 php-cs-fixer@2
-php@7.4
 php@8.0
 php@8.1
 phpbrew
@@ -5031,16 +5035,20 @@ python-certifi
 python-click
 python-cryptography
 python-docopt
+python-filelock
 python-flit-core
 python-gdbm@3.11
 python-gdbm@3.12
+python-jinja
 python-launcher
 python-lsp-server
 python-lxml
 python-mako
 python-markdown
 python-markupsafe
+python-mpmath
 python-mutagen
+python-networkx
 python-packaging
 python-psutil
 python-pycurl
@@ -5048,6 +5056,7 @@ python-pyparsing
 python-pyproject-hooks
 python-pytz
 python-setuptools
+python-sympy
 python-tabulate
 python-tk@3.10
 python-tk@3.11
@@ -5215,6 +5224,7 @@ redpen
 redshift
 redstore
 redwax-tool
+reflex
 reg
 regclient
 regex-opt
@@ -5567,6 +5577,7 @@ sift
 sigma-cli
 signal-cli
 signify-osx
+signmykey
 sigrok-cli
 sigstore
 sile
@@ -5729,6 +5740,7 @@ speedtest-cli
 speex
 speexdsp
 spek
+spglib
 sphinx
 sphinx-doc
 spice-gtk
