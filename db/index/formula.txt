@@ -1639,6 +1639,7 @@ fabric-completion
 fabric-installer
 fades
 fail2ban
+faircamp
 fairymax
 faiss
 fakeroot
@@ -2681,6 +2682,7 @@ install-peerdeps
 instalooter
 instead
 intercal
+intercept
 interface99
 internetarchive
 intltool
@@ -5362,6 +5364,7 @@ ruby@3.1
 rubyfmt
 ruff
 ruff-lsp
+ruler
 run
 runcocoa
 rune
