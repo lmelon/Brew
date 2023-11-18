@@ -30,6 +30,7 @@ acl2
 acme
 acpica
 act
+action-validator
 actionlint
 activemq
 activemq-cpp
@@ -104,6 +105,7 @@ alpine
 alpscore
 alsa-lib
 alure
+amass
 amazon-ecs-cli
 amber
 amdatu-bootstrap
@@ -243,6 +245,7 @@ asciitex
 asdf
 asimov
 asio
+asitop
 ask-cli
 asn
 asn1c
@@ -344,6 +347,7 @@ aws-sso-util
 aws-vault
 aws2-wrap
 awscli
+awscli-local
 awscli@1
 awscurl
 awslogs
@@ -472,6 +476,7 @@ binkd
 binutils
 binwalk
 bioawk
+biodiff
 biome
 bioperl
 biosig
@@ -487,6 +492,7 @@ bittwist
 bitwarden-cli
 bitwise
 bk
+bkcrack
 bkt
 black
 blackbox
@@ -1781,6 +1787,7 @@ fluxctl
 flvmeta
 flvstreamer
 flyctl
+flyscrape
 flyway
 fmdiff
 fmpp
@@ -1965,6 +1972,7 @@ geocode-glib
 geogram
 geographiclib
 geoip
+geoip2fast
 geoipupdate
 geometry
 geomview
@@ -2920,6 +2928,7 @@ kepubify
 kerl
 kertish-dfs
 kettle
+kew
 keychain
 keydb
 keyring
@@ -3941,6 +3950,7 @@ millet
 mimalloc
 mimic
 mimirtool
+minder
 minetest
 mingw-w64
 minica
@@ -4553,6 +4563,7 @@ osctrl-cli
 osi
 osinfo-db
 osinfo-db-tools
+oslo
 osm
 osm-gps-map
 osm-pbf
@@ -4640,6 +4651,7 @@ passpie
 passwdqc
 pastebinit
 pastel
+patat
 patch-package
 patchelf
 patchutils
@@ -4673,6 +4685,7 @@ pdf2djvu
 pdf2image
 pdf2json
 pdf2svg
+pdfalyzer
 pdfcpu
 pdfcrack
 pdfgrep
@@ -5032,16 +5045,20 @@ pyside@2
 pyspelling
 pystring
 python-argcomplete
+python-brotli
 python-build
 python-certifi
 python-click
 python-cryptography
+python-cycler
+python-dateutil
 python-docopt
 python-filelock
 python-flit-core
 python-gdbm@3.11
 python-gdbm@3.12
 python-jinja
+python-kiwisolver
 python-launcher
 python-lsp-server
 python-lxml
@@ -5274,6 +5291,7 @@ rhash
 rhino
 rhit
 rich-cli
+richgo
 riemann
 riemann-client
 riff
@@ -5436,6 +5454,7 @@ scalastyle
 scale2x
 scalingo
 scamper
+scarb
 scc
 sccache
 scdoc
@@ -5548,10 +5567,12 @@ shapelib
 shared-mime-info
 shc
 sheldon
+shell2http
 shellcheck
 shellharden
 shellinabox
 shellshare
+shellspec
 shelltestrunner
 shellz
 shfmt
@@ -5614,6 +5635,7 @@ sjk
 sk
 skaffold
 skaffold@1.39
+skate
 skeema
 ski
 skinny
@@ -5634,6 +5656,7 @@ slirp4netns
 slither-analyzer
 sloc
 sloccount
+sloth
 slowhttptest
 slrn
 slsa-verifier
@@ -5782,6 +5805,7 @@ sqlcipher
 sqlcmd
 sqldiff
 sqlfluff
+sqlfmt
 sqlite
 sqlite-analyzer
 sqlite-utils
@@ -5789,7 +5813,6 @@ sqliteodbc
 sqlmap
 sqlpage
 sqlparse
-sqls
 sqlsmith
 sqlx-cli
 sqsmover
@@ -6046,6 +6069,7 @@ terraform
 terraform-docs
 terraform-graph-beautifier
 terraform-inventory
+terraform-local
 terraform-ls
 terraform-lsp
 terraform-provider-libvirt
@@ -6602,6 +6626,7 @@ wiremock-standalone
 wireshark
 wirouter_keyrec
 with-readline
+witness
 wla-dx
 wllvm
 wmctrl
