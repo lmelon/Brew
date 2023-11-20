@@ -5057,6 +5057,7 @@ python-filelock
 python-flit-core
 python-gdbm@3.11
 python-gdbm@3.12
+python-hatchling
 python-jinja
 python-kiwisolver
 python-launcher
@@ -5065,16 +5066,20 @@ python-lxml
 python-mako
 python-markdown
 python-markupsafe
+python-matplotlib
 python-mpmath
 python-mutagen
 python-networkx
 python-packaging
+python-pathspec
+python-pluggy
 python-psutil
 python-pycurl
 python-pyparsing
 python-pyproject-hooks
 python-pytz
 python-setuptools
+python-setuptools-scm
 python-sympy
 python-tabulate
 python-tk@3.10
@@ -5082,6 +5087,7 @@ python-tk@3.11
 python-tk@3.12
 python-tk@3.9
 python-toml
+python-trove-classifiers
 python-typing-extensions
 python-yq
 python@3.10
@@ -6747,6 +6753,7 @@ xmodmap
 xmount
 xmp
 xmrig
+xnvme
 xonsh
 xorg-server
 xorgproto
