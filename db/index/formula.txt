@@ -24,7 +24,7 @@
 7777@1.1.18
 86box@4.2.1,6130
 8bitdo-ultimate-software@2.0.6
-8x8-work@8.19.2-3
+8x8-work@8.20.2-12
 a-better-finder-attributes@7.36
 a-better-finder-rename@12.12
 a-slower-speed-of-light@2020
@@ -39,7 +39,7 @@ abbyy-finereader-pdf@1402.19
 abcde@2.9.3
 abcl@1.9.2
 abcm2ps@8.14.17
-abcmidi@2025.02.15
+abcmidi@2025.02.16
 abduco@0.6
 abi-compliance-checker@2.3
 abi-dumper@1.2
@@ -105,7 +105,7 @@ adguard@2.16.3.1867
 adguard@nightly@2.17.0.1906
 adios2@2.10.2
 adium@1.5.10.4
-adlock@2.1.6.6
+adlock@2.1.6.9
 admesh@0.98.5
 adns@1.6.1
 adobe-acrobat-pro@24.005.20400
@@ -191,7 +191,7 @@ airspy@1.0.10
 airspyhf@1.6.8
 airtable@1.6.6
 airtame@4.12.0
-airtool@2.5.6
+airtool@2.6
 airtrash@1.0.0
 airunlock@0.4
 airy@3.29.2
@@ -202,7 +202,7 @@ akiflow@2.46.30,bf094ffc
 akku@1.1.0
 akuity@0.20.1
 alac@0.2.0
-alacritty@0.15.0
+alacritty@0.15.1
 aladin@12.060
 alass@2.0.0
 alchemy@008
@@ -230,7 +230,7 @@ alipay-key-tool@2.0.3
 alive2@19.0
 aliwangwang@10.01.06M
 aliworkbench@9.66.01QNM
-aliyun-cli@3.0.252
+aliyun-cli@3.0.253
 aliyunpan@0.3.5
 all-in-one-messenger@2.5.0
 all-repos@1.29.0
@@ -274,13 +274,13 @@ amiberry@7.0.4
 amie@250130.1.1
 amitv87-pip@2.70
 amm@0.4.5
-ammonite-repl@3.0.1
+ammonite-repl@3.0.2
 ammonite@1.28.2
 amneziavpn@4.8.2.3
 amorphousdiskmark@1.2.3,9
 amp@0.7.1
 ampl-asl@1.0.1
-ampl-mp@4.0.0
+ampl-mp@4.0.2
 ampps@4.4
 amqp-cpp@4.3.27
 amtterm@1.7
@@ -314,7 +314,7 @@ ankama@3.12.35
 ankermake@0.9.44_6
 ankerwork@3.0.4
 anki@25.02
-ankiapp@9.9.4
+ankiapp@9.9.6
 anonym@2.3
 another-redis-desktop-manager@1.7.1
 ansible-builder@3.1.0
@@ -346,10 +346,10 @@ anydo@5.0.68
 anyenv@1.1.5
 anylist@1.2,3
 anypointstudio@7.21.0
-anythingllm@1.7.3
-anytype@0.45.2
-anytype@alpha@0.45.2
-anytype@beta@0.45.2
+anythingllm@1.7.4
+anytype@0.45.3
+anytype@alpha@0.45.3
+anytype@beta@0.45.3
 ao@6.9.0
 aoeui@1.6
 aom@3.12.0
@@ -426,7 +426,8 @@ aptly@1.6.1
 aptos@6.1.1
 aqbanking@6.6.0
 aqtinstall@3.2.0
-aqua-data-studio@24.1.1
+aqua-data-studio@25.0.0
+aqua@2.44.1
 aqua@2024.3.2,243.23654.154
 aquamacs@3.6
 aquaskk@4.7.3
@@ -484,7 +485,7 @@ arm-none-eabi-binutils@2.44
 arm-none-eabi-gcc@14.2.0
 arm-none-eabi-gdb@16.2
 arm-performance-libraries@24.10
-armadillo@14.2.3
+armadillo@14.4.0
 armory@0.96.5
 around@1.2.35
 arp-scan@1.10.0
@@ -519,7 +520,7 @@ asciigen@1.0.4
 asciinema@2.4.0
 asciiquarium@1.1
 asciitex@0.21
-asdf@0.16.2
+asdf@0.16.3
 asimov@0.3.0
 asio@1.30.2
 asitop@0.0.24
@@ -551,8 +552,8 @@ astropad@3.7.0
 astroterm@1.0.7
 astyle@3.6.6
 asuka@0.8.5
-asymptote@2.99
-asyncapi@2.16.4
+asymptote@3.00
+asyncapi@2.16.5
 asyncplusplus@1.2
 at-spi2-core@2.54.1
 ata@2.0.4
@@ -679,7 +680,7 @@ aws-c-io@0.15.5
 aws-c-mqtt@0.12.1
 aws-c-s3@0.7.11
 aws-c-sdkutils@0.2.3
-aws-cdk@2.178.2
+aws-cdk@2.179.0
 aws-checksums@0.2.3
 aws-console@1.21.0
 aws-crt-cpp@0.30.2
@@ -690,18 +691,18 @@ aws-iam-authenticator@0.6.30
 aws-keychain@3.0.0
 aws-nuke@3.48.0
 aws-rotate-key@1.2.0
-aws-sam-cli@1.133.0
+aws-sam-cli@1.134.0
 aws-sdk-cpp@1.11.495
 aws-shell@0.2.2
 aws-sso-cli@1.17.0
 aws-sso-util@4.33.0
 aws-vault@7.2.0
 aws-vault@7.2.0
-aws-vpn-client@5.0.1
+aws-vpn-client@5.0.2
 aws2-wrap@1.4.0
 awscli-local@0.22.0
 awscli@1@1.37.20
-awscli@2.24.5
+awscli@2.24.6
 awscurl@0.36
 awsdac@0.21.9
 awslogs@0.15.0
@@ -709,7 +710,7 @@ awsume@4.5.4
 awsweeper@0.12.0
 axel@2.17.14
 axure-rp@11.0.0.4122
-ayugram@5.8.3
+ayugram@5.11.1
 azcopy@10.28.0
 azion@2.5.3
 azqr@2.3.0
@@ -726,7 +727,7 @@ b2-tools@4.3.0
 b2sum@20190724
 b3sum@1.5.5
 b43-fwcutter@019
-ba-connected@1.49.1
+ba-connected@1.55.1
 babel@7.26.4
 babeld@1.13.1
 babeledit@5.3.0
@@ -742,7 +743,7 @@ backyard-ai@0.35.0
 bacon-ls@0.16.0
 bacon@3.10.0
 bacula-fd@15.0.2
-badgeify@1.5.4
+badgeify@1.5.5
 badkeys@0.0.13
 badlion-client@4.5.3
 bagels@0.3.6
@@ -766,7 +767,7 @@ bananas@0.0.22
 bandage@0.9.0
 bandcamp-dl@0.0.16
 bandicoot@1.16.2
-bandit@1.8.2
+bandit@1.8.3
 bandwhich@0.23.1
 bankid@7.15.0
 banking-4@8.7.1,9172
@@ -789,7 +790,7 @@ base16384@2.3.1
 base64@1.5
 base91@0.6.0
 base@2.5.2
-basecamp@3,2.4.1
+basecamp@3,2.4.2
 basedpyright@1.27.1
 basex@11.7
 bash-completion@1.3
@@ -814,7 +815,7 @@ batchoutput-pdf@3.1.4
 bathyscaphe@3.2.1,1101
 batik@1.18
 bats-core@1.11.1
-batt@0.3.4
+batt@0.3.6
 batteries@2.3.3
 battery-buddy@1.0.3
 battery-report@1.2.0
@@ -902,7 +903,7 @@ bettercap@2.41.0
 betterdiscord-installer@1.3.0
 betterdisplay@3.3.4
 bettermouse@1.6,6830
-bettertouchtool@5.199,2025021219
+bettertouchtool@5.200,2025021701
 betterzip@5.3.4
 betty@0.1.7
 betwixt@1.6.1
@@ -1061,11 +1062,11 @@ bnfc@2.9.5
 bob@0.10.3
 bob@4.0.3
 bobhelper@0.1.0
-bochs@2.8
+bochs@3.0
 bogofilter@1.2.5
 boinc@8.0.2
 bold@0.1.0
-boltai@1.32.2
+boltai@1.32.3
 bombadillo@2.4.0
 bomber@0.5.1
 bome-network@1.6.0
@@ -1124,7 +1125,7 @@ boxcryptor@3.13.680
 boxes@2.3.1
 boxy-suite@3.0.0
 bozohttpd@20240126
-bpftop@0.5.2
+bpftop@0.6.0
 bpm-tools@0.3
 bpython@0.25
 bpytop@1.0.68
@@ -1137,7 +1138,7 @@ brainfuck@2.7.3
 brave-browser@1.75.178.0
 brave-browser@beta@1.76.58.0
 brave-browser@dev@1.61.87.0
-brave-browser@nightly@1.77.42.0
+brave-browser@nightly@1.77.45.0
 breaktimer@1.3.2
 breezy@3.3.9
 breitbandmessung@3.8.0
@@ -1150,7 +1151,7 @@ brewservicesmenubar@4.1
 brewtarget@4.0.17
 bria@6.7.3,126196
 bricklink-partdesigner@2.24.12_1
-bricklink-studio@2.24.12_1
+bricklink-studio@2.25.2_1
 bricksmith@3.1.0
 brickstore@2024.12.3
 bridge@2024.0.7
@@ -1236,7 +1237,7 @@ byteman@4.0.24
 bzflag@2.4.26
 bzip2@1.0.8
 bzip3@1.5.1
-bzt@1.16.38
+bzt@1.16.39
 c-ares@1.34.4
 c-blosc2@2.16.0
 c-blosc@1.21.6
@@ -1246,7 +1247,7 @@ c10t@1.7
 c2048@1.0.3
 c2patool@0.14.0
 c2rust@0.19.0
-c3c@0.6.6
+c3c@0.6.7
 c4core@0.2.5
 c7n@0.9.43.0
 c@0.14
@@ -1255,7 +1256,7 @@ cabal-install@3.14.1.1
 cabal@8.0.0
 cabextract@1.11
 cabin@0.11.1
-cables@0.5.6
+cables@0.5.7
 cabocha@0.69
 cacher@2.47.6
 cad-assistant@1.6.0,2021-10-06
@@ -1320,7 +1321,7 @@ caption@2.0.1
 capto@2.1.2,1002.1.2013
 caracal@0.2.3
 carapace@1.2.1
-carbide-create@778
+carbide-create@813
 carbon-copy-cloner@5@5.1.28.6213
 carbon-copy-cloner@6@6.1.11.7673
 carbon-copy-cloner@7.0.4,8082
@@ -1357,7 +1358,7 @@ cargo-instruments@0.4.11
 cargo-llvm-cov@0.6.16
 cargo-llvm-lines@0.4.42
 cargo-make@0.37.24
-cargo-msrv@0.17.1
+cargo-msrv@0.18.1
 cargo-nextest@0.9.91
 cargo-outdated@0.16.0
 cargo-public-api@0.44.0
@@ -1425,7 +1426,7 @@ cddlib@0.94m
 cdebug@0.0.18
 cdecl@2.5
 cdi@2.5.0
-cdk8s@2.198.326
+cdk8s@2.198.328
 cdk@5.0-20250116
 cdktf@0.20.11
 cdlabelgen@4.3.0
@@ -1451,7 +1452,7 @@ cerebro@0.11.0
 ceres-solver@2.2.0
 cern-ndiff@5.09.03
 cernbox@5.3.1.14387
-certbot@3.1.0
+certbot@3.2.0
 certgraph@20220513
 certifi@2025.1.31
 certigo@1.16.0
@@ -1488,7 +1489,7 @@ chafa@1.14.5
 chai@3.3.0
 chain-bench@0.1.10
 chainhook@1.8.0
-chainloop-cli@0.163.0
+chainloop-cli@0.164.0
 chainner@0.24.1
 chainsaw@2.11.0
 chaiscript@6.1.0
@@ -1519,8 +1520,8 @@ chatmate-for-whatsapp@4.3.1,482,1537891987
 chatology@1.2.5
 chatterino@2.5.2
 chatty@0.26
-chatwise@0.6.81
-chatwork@2.11.0
+chatwise@0.6.84
+chatwork@2.12.1
 chcase@2.0
 cheapglk@1.0.6
 cheat@4.4.2
@@ -1649,7 +1650,7 @@ clblast@1.6.3
 clean-me@1.4.2
 clean@3.4
 cleanapp@5.1.3
-cleanclip@2.3.4
+cleanclip@2.4.0
 cleaneronepro@6.7.7,5499
 cleanmymac-zh@4.15.10
 cleanmymac@5.0.5,50005.0.2502051207,1738768312
@@ -1711,7 +1712,7 @@ clojurescript@1.11.132
 clone-hero@1.0.0.4080
 clonk@1.0
 cloog@0.21.1
-clop@2.8.7
+clop@2.9.0
 closure-compiler@20240317
 cloud-nuke@0.38.2
 cloud-pbx@44.12.0
@@ -1822,7 +1823,7 @@ codux@15.42.0
 coffeescript@2.7.0
 coffitivity-offline@1.0.2
 cog@0.13.7
-cog@2969,7bb607035
+cog@2979,293a15911
 coherence-x@4.7.1
 coin-wallet@6.7.0
 coin3d@4.0.3
@@ -1919,7 +1920,7 @@ cool-retro-term@1.2.0
 coolterm@2.3.0.3.0.1359
 coordgen@3.0.2
 copa@0.9.0
-copier@9.4.1
+copier@9.5.0
 copilot-for-xcode@0.35.4
 copilot@1.34.0
 copilot@5.1.7,254-219e0ed8
@@ -2066,11 +2067,11 @@ cryptopp@8.9.0
 cryptr@0.6.0
 crystal-icr@0.9.0
 crystal@1.15.1
-crystaldiffract@7.0.4
+crystaldiffract@7.1.0
 crystalfetch@2.1.1
 crystalline@0.16.0
-crystalmaker@11.1.1
-crystalviewer@11.2.4
+crystalmaker@11.5.0
+crystalviewer@11.3.0
 crytic-compile@0.3.8
 cscope@15.9
 cscreen@2012.09
@@ -2116,7 +2117,7 @@ curlcpp@3.1
 curlftpfs@0.9.2
 curlie@1.7.2
 curlpp@0.8.1
-curseforge@1.271.0-0
+curseforge@1.272.1-1
 curseofwar@1.3.0
 cursor@0.45.11,250207y6nbaw5qc
 cursorcerer@3.5
@@ -2141,7 +2142,7 @@ cycling74-max@9.0.4,250123
 cyclonedx-gomod@1.9.0
 cyclonedx-python@5.1.2
 cycode@2.2.0
-cyctl@0.17.0
+cyctl@0.17.1
 cyme@2.1.1
 cypher-shell@2025.01.0
 cyphernetes@0.16.0
@@ -2179,7 +2180,7 @@ dart-sdk@3.7.0
 dartsim@6.15.0
 darwindumper@3.1.1
 dasel@2.8.1
-dash-dash@22.1.0
+dash-dash@22.1.1
 dash@0.5.12
 dash@6@6.4.3
 dash@7.3.4
@@ -2218,7 +2219,7 @@ db-browser-for-sqlite@nightly@latest
 db-vcs@1.1
 dbacl@1.14.1
 dbdeployer@1.73.0
-dbeaver-community@24.3.4
+dbeaver-community@24.3.5
 dbeaver-enterprise@24.3.0
 dbeaverlite@24.3.0
 dbeaverultimate@24.3.0
@@ -2259,7 +2260,7 @@ dd-utility@1.11
 ddate@0.2.2
 ddcctl@1
 ddclient@4.0.0
-ddcutil@2.1.4
+ddcutil@2.2.0
 ddd@3.4.1
 ddgr@2.2
 ddh@0.13.0
@@ -2269,7 +2270,7 @@ ddpm@1.3.2.0015
 ddrescue@1.29
 deadbeef@nightly@latest
 deadbolt@2.0.2
-deadfinder@1.5.1
+deadfinder@1.6.1
 deark@1.6.8
 deathtodsstore@1.0.5
 debianutils@5.21
@@ -2284,7 +2285,7 @@ decrediton@2.0.5
 deelay@1.3.1,2025,01
 deeper@3.0.9
 deepgit@4.4
-deepl@25.2.11691813
+deepl@25.2.11705510
 deepnest@1.0.5
 deepstream@7.0.10
 deezer@7.0.20
@@ -2374,7 +2375,7 @@ dhcpdump@1.9
 dhcping@1.2
 dhex@0.69
 dhs@1.5.1
-di@5.0.9
+di@5.0.10
 dia@0.97.2,7
 diagnostics@1.4.1
 dialog@1.3-20250116
@@ -2407,7 +2408,7 @@ digikam@8.5.0
 digital@0.31
 digitemp@3.7.2
 dillo@3.2.0
-dingtalk@7.6.35,42453180
+dingtalk@7.6.45,43622393
 dintch@1.6,2023.05
 dipc@1.0.0
 dirac@1.0.2
@@ -2510,19 +2511,20 @@ docker-machine-driver-vmware@0.1.5
 docker-machine-driver-vultr@2.2.0
 docker-machine-nfs@0.5.4
 docker-machine-parallels@2.0.1
-docker-machine@0.16.2-gitlab.32
+docker-machine@0.16.2-gitlab.33
 docker-slim@1.40.11
 docker-squash@1.2.2
 docker-toolbox@19.03.1
 docker@27.5.1
 docker@4.38.0,181591
 dockerfile-language-server@0.13.0
+dockerfilegraph@0.17.10
 dockerize@0.9.2
 dockey@1.2
 dockfix@3.5.3
 dockly@3.24.4
 dockmate@0.8.7
-dockside@1.9.42
+dockside@1.9.43
 dockstation@1.5.1
 dockutil@3.1.3
 dockview@1.5.3
@@ -2542,8 +2544,8 @@ doll@0.0.9.2
 dolphie@6.7.2
 dolphin@2412
 dolphin@beta@2412
-dolphin@dev@2412-298,e4,79
-dolt@1.49.1
+dolphin@dev@2412-308,ae,2e
+dolt@1.49.2
 doltgres@0.17.0
 domzilla-caffeine@1.5
 dooit@3.1.0
@@ -2558,7 +2560,6 @@ dosbox-staging@0.82.0
 dosbox-staging@0.82.0
 dosbox-x@2025.02.01
 dosbox-x@2025.02.01,20250201150724
-dosbox@0.74-3
 dosbox@0.74-3,3
 dosfstools@4.2
 dotbot@1.21.0
@@ -2642,7 +2643,7 @@ dsocks@1.8
 dspdfviewer@1.15.1
 dsq@0.23.0
 dssim@3.3.4
-dstack@0.18.41
+dstack@0.18.42
 dstask@0.27
 dsvpn@0.1.4
 dtach@0.9
@@ -2657,7 +2658,7 @@ dub@1.38.1
 duc@1.4.5
 duck@9.1.2.42722
 duckdb@1.2.0
-duckduckgo@1.125.1,365
+duckduckgo@1.126.0,369
 ducker@0.2.4
 duckietv@1.1.5
 duckscript@0.11.1
@@ -2724,7 +2725,7 @@ dyld-headers@1241.17
 dylibbundler@1.0.5
 dymo-connect@1.4.7.49
 dyn-updater@5.5.0
-dynaconf@3.2.7
+dynaconf@3.2.10
 dynalist@1.0.6
 dynamic-dark-mode@1.5.2
 dynamips@0.2.23
@@ -2784,10 +2785,10 @@ ecs-deploy@1.15.0
 ed@1.21
 edbrowse@3.8.10
 eddie@2.24.6
-edencommon@2025.02.10.00
+edencommon@2025.02.17.00
 edex-ui@2.2.8
 edfbrowser@1.84,81b147ef06488445bd7ef8fe4b036648
-edgevpn@0.30.0
+edgevpn@0.30.1
 editaro@1.7.1
 editorconfig-checker@3.2.0
 editorconfig@0.12.9
@@ -2799,7 +2800,7 @@ eg-examples@1.2.3
 eg@1.02
 egctl@1.3.0
 eget@1.3.4
-egnyte@1.4.0,2184
+egnyte@1.4.1,2195
 egovframedev@4.2.0
 ehco@1.1.5
 eiffelstudio@23.09.107341
@@ -2834,7 +2835,7 @@ elektra@0.11.0
 elektron-overbridge@2.13.4,10,2024
 elektron-transfer@1.9.5,10,2024
 element@1.11.92
-element@nightly@2025021501
+element@nightly@2025021801
 elephas@10.12
 elephas@beta@11.094
 elephicon@3.3.3
@@ -2856,7 +2857,7 @@ elm-format@0.8.7
 elm@0.19.1
 elmedia-player@8.21
 eloquent@2.6.7
-eloston-chromium@133.0.6943.53-1.1
+eloston-chromium@133.0.6943.98-1.1
 elpass@1.5.7,503
 elvis@3.2.6
 elvish@0.21.0
@@ -2919,7 +2920,7 @@ entr@5.6
 entry@2.1.23
 envchain@1.1.0
 envconsul@0.13.2
-envd@0.4.3
+envd@1.0.1
 envelope@0.5.1
 envio@0.6.1
 envkey@1.5.10
@@ -2957,7 +2958,7 @@ erigon@2.55.1
 erlang@24@24.3.4.17
 erlang@25@25.3.2.16
 erlang@26@26.2.5.7
-erlang@27.2.2
+erlang@27.2.3
 erlang_ls@1.1.0
 erofs-utils@1.8.5
 esbuild@0.25.0
@@ -2975,7 +2976,7 @@ esptool@4.8.1
 etcd-cpp-apiv3@0.15.4
 etcd@3.5.18
 ethereum-wallet@0.11.1
-ethereum@1.15.1
+ethereum@1.15.2
 etl@1.5.3
 etrecheckpro@6.8.8
 etsh@5.4.0
@@ -3104,7 +3105,7 @@ fastqc@0.12.1
 fastrawviewer@2.0.9.2038
 fastscripts@3.3.4
 fasttext@0.9.2
-fatal@2025.02.10.00
+fatal@2025.02.17.00
 fathom@1.38.0
 fatsort@1.6.5
 faudio@25.02
@@ -3116,10 +3117,10 @@ favirecon@0.1.3
 favro@1.0.124
 faxbot@2.6.2
 fb-client@2.3.0
-fb303@2025.02.10.00
+fb303@2025.02.17.00
 fblog@4.13.1
 fbreader@2.1.3
-fbthrift@2025.02.10.00
+fbthrift@2025.02.17.00
 fceux@2.6.6
 fcft@3.1.10
 fcgi@2.4.4
@@ -3150,10 +3151,10 @@ fellow@1.4.48
 feluda@1.3.0
 fend@1.5.5
 fenix@2.0.0
-fennel@1.5.1
+fennel@1.5.3
 ferdium@7.0.0
 ferium@4.7.1
-fern-api@0.53.2
+fern-api@0.53.7
 feroxbuster@2.11.0
 fertigt-slate@1.0
 fetch-crl@3.0.23
@@ -3190,7 +3191,7 @@ figma-agent@125.0.8
 figma@125.0.8
 figma@beta@125.2.1
 figtree@1.4.4
-fiji@20250206-1617
+fiji@20250217-2017
 file-formula@5.46
 file-juicer@4.109
 file-roller@44.5
@@ -3217,7 +3218,7 @@ findergo@1.4.0
 findomain@9.0.4
 findutils@4.10.0
 fing-cli@5.5.2
-fing@3.8.0
+fing@3.8.1
 finicky@3.4.0
 fio@3.38
 firealpaca@2.13.9
@@ -3229,9 +3230,9 @@ firefly-shimmer@2.1.16
 firefly@1.3.2
 firefly@2.0.12
 firefox@135.0
-firefox@beta@136.0b6
+firefox@beta@136.0b7
 firefox@cn@116.0
-firefox@developer-edition@136.0b6
+firefox@developer-edition@136.0b7
 firefox@esr@128.7.0
 firefox@nightly@latest
 firefoxpwa@2.14.1
@@ -3241,21 +3242,21 @@ fiscript@1.0.1
 fish-lsp@1.0.8-4
 fish@3.7.1
 fisher@4.4.5
-fishing-funds@8.4.0
+fishing-funds@8.4.1
 fission@2.8.8
 fitbit-os-simulator@0.9.4
 fits@1.6.0
-fixkey@2.9.0
+fixkey@2.9.1
 fizmo@0.8.5
 fizsh@1.0.9
-fizz@2025.02.10.00
+fizz@2025.02.17.00
 fl-studio@24.1.2.4074
 flac123@2.1.1
 flac@1.4.3
 flacon@12.0.0
 flactag@2.0.4
 flagd@0.12.1
-flake8@7.1.1
+flake8@7.1.2
 flake@0.11
 flame@3.0.0,80
 flamebearer@1.1.3
@@ -3268,7 +3269,7 @@ flarectl@0.115.0
 flash-decompiler-trillix@5.3.1301
 flash@2.7.2
 flashrom@1.5.1
-flashspace@1.3.21
+flashspace@1.4.22
 flatbuffers@25.2.10
 flatcc@0.6.1
 flavours@0.7.1
@@ -3323,7 +3324,7 @@ flvmeta@1.2.2
 flvstreamer@2.1c1
 fly@7.12.1
 flycast@2.4
-flyctl@0.3.81
+flyctl@0.3.82
 flycut@1.9.6
 flyenv@4.8.5
 flying-carpet@8.0.1
@@ -3359,7 +3360,7 @@ foldit@42
 follow@0.3.5
 follow@alpha@0.0.1-alpha.22
 follow@nightly@0.3.5
-folly@2025.02.10.00
+folly@2025.02.17.00
 folx@5.27
 foma@0.9.18
 fon-flash-cli@1.14.0
@@ -5488,7 +5489,7 @@ font-sitara@latest
 font-six-caps@latest
 font-sixtyfour-convergence@latest
 font-sixtyfour@latest
-font-sketchybar-app-font@2.0.31
+font-sketchybar-app-font@2.0.32
 font-skranji@latest
 font-slabo-13px@latest
 font-slabo-27px@latest
@@ -5844,7 +5845,7 @@ fprobe@1.1
 fq@0.13.12
 fractal-bot@3.00.21
 fragroute@1.2
-framer@2025.5.1
+framer@2025.7.1
 franz@5.10.0
 frappe-books@0.27.0
 freac@1.1.7
@@ -6001,7 +6002,7 @@ gaul@0.1850-0
 gauntlet@14
 gauth@1.5.0
 gawk@5.3.1
-gaze@1.2.0
+gaze@1.2.1
 gb-studio@4.1.3
 gcab@1.6
 gcal@4.1
@@ -6133,7 +6134,7 @@ ghost-browser@2.4.1.0
 ghostscript@10.04.0
 ghosttile@15,15,1510040474
 ghostty@1.1.2
-ghostty@tip@9535,6d8db4b380e2c3be79613ba2804dee0b3351481b
+ghostty@tip@9559,da32534e8a63423d34d46caa9f60f342ed27235f
 ghostunnel@1.8.4
 ghq@1.7.1
 ghr@0.17.0
@@ -6324,7 +6325,7 @@ global@6.6.14
 globe@0.0.20140814
 globjects@1.1.0
 glog@0.6.0
-glooctl@1.18.7
+glooctl@1.18.8
 gloox@1.0.28
 glow@2.0.0
 glpk@5.0
@@ -6444,7 +6445,7 @@ gollama@1.30.4
 gollum@0.6.0
 golly@4.3
 gom@0.4
-gomi@1.4.2
+gomi@1.4.3
 gomodifytags@1.17.0
 gomplate@4.3.0
 goneovim@0.6.11
@@ -6511,6 +6512,7 @@ gotpm@0.4.4
 gource@0.55
 govc@0.48.1
 govulncheck@1.1.4
+gowall@0.2.0
 gowsdl@0.5.0
 gox@1.0.1
 goxel@0.15.1
@@ -6574,6 +6576,7 @@ grammarly@1.5.81
 gramps@5.2.4,2
 grandperspective@3.5.1
 grandtotal@9.0.4.12
+granola@5.256.0
 grantlee@5.3.1
 grap@1.48
 graph-tool@2.91
@@ -6754,7 +6757,7 @@ harfbuzz@10.2.0
 harlequin@2.0.5
 harmony@0.9.1
 haroopad@0.13.2
-harper@0.21.1
+harper@0.22.0
 has@1.5.0
 hashbackup@3291
 hashcash@1.22
@@ -6767,6 +6770,7 @@ haste-client@0.3.0
 hasura-cli@2.45.1
 hatari@2.5.0
 hatch@1.14.0
+havener@2.2.6
 havn@0.1.18
 hawkeye@6.0.1
 haxe@4.3.6
@@ -6864,6 +6868,8 @@ historyhound@2.3.5
 hive@3.1.3
 hivemind@1.1.0
 hivex@1.3.24
+hk@0.2.3
+hl@0.30.3
 hledger@1.41
 hlint@3.10
 hma-vpn@latest
@@ -6927,11 +6933,11 @@ htmltest@0.17.0
 htop@3.3.0
 htpdate@2.0.0
 htslib@1.21
-httm@0.46.2
+httm@0.46.3
 http-prompt@2.1.0
 http-server-rs@0.8.9
 http-server@14.1.1
-http-toolkit@1.19.4
+http-toolkit@1.19.5
 http_load@20160309
 httpd@2.4.63
 httpdiff@1.0.0
@@ -6954,7 +6960,7 @@ huexpress@3.0.4
 huggingchat@0.7.0
 huggingface-cli@0.28.1
 hugin@2019.2.0
-hugo@0.143.1
+hugo@0.144.0
 huly@0.6.447
 humanlog@0.7.8
 hummingbird@1.3.0
@@ -6963,7 +6969,7 @@ hurl@6.0.0
 hush@1.0
 hut@0.6.0
 hwatch@0.3.18
-hwloc@2.11.2
+hwloc@2.12.0
 hwsensors@6.26.1440
 hy@1.0.0
 hydra@9.5
@@ -6988,7 +6994,7 @@ hyx@2024.02.29
 hz@0.9.1
 i1profiler@3.8.4.18193
 i2c-tools@4.4
-i2p@2.7.0
+i2p@2.8.1
 i2pd@2.56.0
 i2util@5.1.4
 i386-elf-gdb@16.2
@@ -7029,7 +7035,7 @@ icemon@3.3
 icestudio@0.12
 icloud-control@1.2.0
 icloudpd@1.26.1
-icollections@8.7.1
+icollections@8.7.2
 icon-naming-utils@0.8.90
 icon-shelf@0.1.28
 icon@9.5.24b
@@ -7120,7 +7126,7 @@ imgdiff@1.0.2
 imgotv@6.5.2
 imgp@2.9
 imgproxy@3.27.2
-imhex@1.36.2
+imhex@1.37.0
 imlib2@1.12.3
 immer@0.8.1
 immich-cli@2.2.50
@@ -7242,7 +7248,7 @@ iproute2@6.13.0
 iproute2mac@1.5.4
 ipsecuritas@5.0.1
 ipsumdump@1.86
-ipsw@3.1.570
+ipsw@3.1.572
 iptables@1.8.11
 iptvnator@0.16.0
 iputils@20240905
@@ -7326,7 +7332,7 @@ jabba@0.14.0
 jabra-direct@6.21.01701
 jabref@5.15
 jack@1.9.22
-jackett@0.22.1433
+jackett@0.22.1438
 jad@1.5.8g
 jadx@1.5.1
 jagex@1.18.0
@@ -7337,13 +7343,12 @@ jalview@2.11.4.0
 jam@2.6.1
 jameica@2.10.5
 james@2.1.2
-jamf-migrator@7.4.2
 jami@2.34,2024121913
 jamie@4.2.5
 jamkazam@1.0.4048
 jamovi@2.3.28.0
 jamulus@3.11.0
-jan@0.5.14
+jan@0.5.15
 jandi-statusbar@1.15
 jandi@1.7.7
 janet@1.37.1
@@ -7370,7 +7375,7 @@ jcal@0.4.1
 jclasslib-bytecode-viewer@6.1
 jcryptool@1.0.9
 jd-gui@1.6.6
-jd@2.1.0
+jd@2.1.2
 jdiskreport@1.4.1
 jdk-mission-control@9.0.0,10
 jdnssec-tools@0.20
@@ -7383,7 +7388,7 @@ jedit@5.7.0
 jello@1.6.0
 jellybeansoup-netflix@1.0.5
 jellyfin-media-player@1.11.1
-jellyfin@10.10.5
+jellyfin@10.10.6
 jellyfish@2.3.1
 jemalloc@5.3.0
 jena@5.3.0
@@ -7508,6 +7513,7 @@ jsonpp@1.3.0
 jsonrpc-glib@3.44.1
 jsonschema2pojo@1.2.2
 jsontoolkit@2.0.0
+jsrepo@1.37.0
 jsvc@1.4.1
 jt-bridge@3.4.3
 jtbl@1.6.0
@@ -7558,7 +7564,7 @@ k3sup@0.13.8
 k6@0.57.0
 k8sgpt@0.3.48
 k8studio@2.0.0
-k9s@0.40.0
+k9s@0.40.4
 kactus@0.3.35
 kafka@3.9.0
 kahip@3.18
@@ -7678,7 +7684,7 @@ kimwitu++@2.3.13
 kin@2.1.13
 kind@0.27.0
 kindavim@70
-kindle-comic-converter@7.1.2
+kindle-comic-converter@7.2.0
 kindle-comic-creator@1.160
 kindle-create@1.98
 kindle-previewer@3.91.0
@@ -7688,7 +7694,7 @@ kit@2.3.0
 kitchen-completion@1.0.0
 kitchen-sync@2.20
 kitematic@0.17.13
-kitex@0.12.1
+kitex@0.12.2
 kitty@0.39.1
 kitty@nightly@latest
 kiwi-for-gmail@4.2.13
@@ -7748,7 +7754,7 @@ krakend@2.9.1
 krb5@1.21.3
 krew@0.4.4
 kreya@1.16.0
-krisp@2.54.6
+krisp@2.55.5
 krita@5.2.9
 ksdiff@3.3,146
 ksh93@1.0.10
@@ -7810,12 +7816,12 @@ kugoumusic@3.1.2
 kui@13.1.4
 kumactl@2.9.3
 kumo@1.28
-kunkun@0.1.22
+kunkun@0.1.23
 kustomize@5.6.0
 kustomizer@2.2.1
 kuto@0.3.6
 kuttl@0.21.0
-kuzco@1.3.0
+kuzco@1.4.0
 kuzu@0.8.0
 kvazaar@2.3.1
 kvirc@5.2.6,Quasar
@@ -7826,7 +7832,6 @@ kyokan-bob@2.1.0
 kyoto-cabinet@1.2.80
 kyoto-tycoon@0.9.56
 kytea@0.4.7
-kyua@0.13
 kyverno@1.13.4
 lab@0.0.74,untagged-f2f7de6625ed43865c06
 lab@0.25.1
@@ -7853,7 +7858,7 @@ lantern@latest
 lapack@3.12.1
 lapce@0.4.2
 laravel-kit@2.0.9
-lark@7.35.8,a1c3f166
+lark@7.36.7,b8eeb8f1
 lasi@1.1.3
 lasso@1.7.1
 lasso@2.8.2
@@ -7938,7 +7943,7 @@ legcord@1.1.0
 legit@1.2.0.post0
 legitify@1.0.11
 lego-mindstorms-ev3@1.4.4
-lego@4.21.0
+lego@4.22.2
 lehreroffice@2024.5.3
 leiningen@2.11.2
 lemmeknow@0.8.0
@@ -7951,7 +7956,7 @@ lepton@1.10.0
 leptonica@1.85.0
 lerna@8.1.9
 less@668
-lesspipe@2.17
+lesspipe@2.18
 lets@3.1.0
 letter-opener@15.0.2
 levant@0.3.3
@@ -8177,7 +8182,7 @@ libisofs@1.5.6
 libjcat@0.2.3
 libjson-rpc-cpp@1.4.1
 libjuice@1.5.9
-libjwt@2.1.1
+libjwt@3.2.0
 libkate@0.4.1
 libkeccak@1.4.2
 libkeyfinder@2.2.8
@@ -8407,7 +8412,7 @@ libtool@2.5.4
 libtorrent-rakshasa@0.15.1
 libtorrent-rasterbar@2.0.11
 libtpms@0.10.0
-libtrace@4.0.27
+libtrace@4.0.28
 libtrng@4.27
 libu2f-server@1.1.0
 libucl@0.9.2
@@ -8561,10 +8566,8 @@ links@2.30
 linn-konfig@4.37.172
 linode-cli@5.56.2
 linphone@5.2.6
-linux-headers@4.15@4.15.18
 linux-headers@4.4@4.4.302
 linux-headers@5.15@5.15.178
-linux-headers@5.16@5.16.20
 linux-pam@1.7.0
 liqoctl@0.10.3
 liquibase@4.31.0
@@ -8593,12 +8596,12 @@ livetail@2.1
 lizard-analyzer@1.17.19
 lizard@2.1
 lla@0.3.10
-llama.cpp@4730
+llama.cpp@4735
 llamachat@1.2.0
 lld@19.1.7
 lldpd@1.0.19
 llgo@0.9.9
-llm@0.21
+llm@0.22
 llnode@4.0.0
 llvm@11@11.1.0
 llvm@12@12.0.1
@@ -8667,7 +8670,7 @@ logseq@0.10.9
 logstalgia@1.1.4
 logstash@8.17.2
 logswan@2.1.14
-logtalk@3.89.0
+logtalk@3.89.1
 loki@3.4.2
 lol-html@2.2.0
 lolcat@100.0.1
@@ -8689,7 +8692,7 @@ loupedeck@5.9.1.19365
 lout@3.43
 love@11.5
 low-profile@4.0.3
-lowdown@2.0.0
+lowdown@2.0.2
 lp_solve@5.5.2.11
 lpc21isp@1.97
 lpeg@1.1.0
@@ -8713,7 +8716,6 @@ ltl2ba@1.3
 ltspice@17.2.4
 lttng-ust@2.13.8
 lua-language-server@3.13.6
-lua@5.1@5.1.5
 lua@5.3@5.3.6
 lua@5.4.7
 luacheck@1.2.0
@@ -8728,7 +8730,7 @@ lucky-commit@2.2.3
 ludusavi@0.28.0
 ludwig@3.1.8
 luit@20240910
-lulu@3.1.1
+lulu@3.1.2
 lumen@1.2.2
 luminance-hdr@2.6.0
 lunacy@10.11
@@ -8744,7 +8746,7 @@ lune@0.8.9
 luniistore@4.0.312
 lunzip@1.15
 lutok@0.6
-luv@1.50.0-0
+luv@1.50.0-1
 luvit@2.18.1
 lux@0.24.1
 luxmark@3.1
@@ -8791,7 +8793,7 @@ mac-mouse-fix@3.0.3
 mac-robber@1.02
 mac2imgur@226
 mac@10.96
-macai@2.0.8
+macai@2.0.9
 macast@0.7
 macbreakz@5.46
 macchina@6.4.0
@@ -8803,7 +8805,7 @@ macdown@0.7.2
 macdroid@2.2
 macdropany@3.0.2
 macforge@1.1.0
-macfuse@4.8.3
+macfuse@4.9.1
 macfuse@dev@4.9.1
 macgamestore@4.3.4,6084
 macgdbp@2.1.2
@@ -8818,7 +8820,7 @@ macjournal@7.4
 mackup@0.8.41
 maclaunch@2.5
 macloggerdx@6.54
-macloggerdx@beta@6.55b12
+macloggerdx@beta@6.55b13
 macmediakeyforwarder@3.1.2
 macmon@0.5.1
 macmorpheus@0.2
@@ -8911,7 +8913,7 @@ man-db@2.13.0
 man2html@3.0.1
 mandoc@1.14.6
 mandown@1.0.4
-manico@3.8,494
+manico@3.9,498
 manictime@2024.3.0.0
 manifest-tool@2.1.9
 manila@1.0.1
@@ -9029,7 +9031,7 @@ md5deep@4.4
 md5sha1sum@0.9.5
 mda-lv2@1.2.10
 mdb-accdb-viewer@2.3.2
-mdbook@0.4.44
+mdbook@0.4.45
 mdbtools@1.0.1
 mdcat@2.7.1
 mdds@3.0.0
@@ -9070,7 +9072,7 @@ mediathekview@14.1.0
 medibangpaintpro@29.1
 medis@2.15.1
 mednafen@1.32.1
-medusa@1.1.0
+medusa@1.1.1
 meek@0.38.0
 meetingbar@4.10.0
 mega@11.0.13
@@ -9079,8 +9081,8 @@ megacmd@2.0.0
 megasync@5.8.0.2
 megatools@1.11.3.20250203
 megazeux@2.93b
-meilisearch@1.12.8
-melange@0.20.0
+meilisearch@1.13.0
+melange@0.20.1
 meld-studio@0.8.3.1
 meld@3.21.0-r3,19
 meli@0.8.10
@@ -9135,7 +9137,7 @@ meta-package-manager@5.20.0
 meta-quest-developer-hub@5.3.1,af722b7d38cc3f08d2a2c3769bdef60e
 meta@2.2
 metabase@0.41.6
-metabase@0.53.2
+metabase@0.53.3
 metaimage@2.6.7
 metalang99@1.13.3
 metals@1.5.1
@@ -9184,7 +9186,7 @@ microsoft-auto-update@4.77.24121924
 microsoft-azure-storage-explorer@1.37.0
 microsoft-edge@133.0.3065.69,1f23240b-ab7b-4f22-9b0f-dd3fc2639c09
 microsoft-edge@beta@134.0.3124.8,c2e9acfc-79bd-4537-9df9-3fbeffbe0263
-microsoft-edge@canary@135.0.3140.0,4c7e4579-2687-427b-9fa2-7ca127e4bda8
+microsoft-edge@canary@135.0.3144.0,a0b81e97-0e59-4f25-8d13-2364f6768166
 microsoft-edge@dev@134.0.3124.5,fc26b1c0-d48c-4448-a630-9e94063a5749
 microsoft-excel@16.94.25020927
 microsoft-office-businesspro@16.94.25020927
@@ -9217,7 +9219,7 @@ mihomo@1.19.2
 mikmod@3.2.9
 miktex-console@22.1
 mikutter@5.1.1
-milanote@3.4.111
+milanote@3.4.113
 milkman@5.9.0
 milkytracker@1.05.01
 mill@0.12.5
@@ -9281,7 +9283,7 @@ mipony@1.12,0
 miro@0.10.80
 mirrordisplays@1.2
 miruo@0.9.6b
-mise@2025.2.5
+mise@2025.2.6
 mission-control-plus@1.24
 missive@10.64.1
 mist-cli@2.1.1
@@ -9289,7 +9291,7 @@ mist@0.20.1
 mit-app-inventor@3.0rc3
 mit-scheme@12.1
 mitie@0.7
-mitmproxy@11.1.2
+mitmproxy@11.1.3
 mitti@2.8.7,1305
 mix-completion@0.8.2
 mixed-in-key-live@11.0.1.550
@@ -9297,7 +9299,7 @@ mixed-in-key@11.0.6.6484,67
 mixin@2.1.2
 mixing-station@2.2.4
 mixxx@2.5.0
-mixxx@snapshot@2.6-alpha-233-g8ee3b14e0f
+mixxx@snapshot@2.6-alpha-240-g17b3b27c94
 mjml@3.0.4
 mjml@4.15.3
 mjolnir@1.0.2
@@ -9463,7 +9465,7 @@ mp3gain-express@2.5
 mp3gain@1.6.2
 mp3info@0.8.5a
 mp3splt@2.6.2
-mp3tag@1.8.27
+mp3tag@1.9.0
 mp3unicode@1.2.1
 mp3val@0.1.8
 mp3wrap@0.5
@@ -9553,7 +9555,7 @@ multipass@1.15.0
 multipatch@2.0
 multitail@7.1.5
 multitime@1.4
-multitouch@1.27.42
+multitouch@1.27.43
 multiviewer-for-f1@1.37.0,224650033
 mumble@1.5.735
 mumble@snapshot@1.5.629
@@ -9573,7 +9575,7 @@ murex@6.4.2063
 murus@2.5.1
 musaicfm@1.2.5
 muse@4.1.1
-museeks@0.20.6
+museeks@0.20.7
 musepack@r475
 musescore@4.4.4.243461245
 music-decoy@1.1
@@ -9581,7 +9583,7 @@ music-manager@1.0.635.372
 music-miniplayer@1.13
 music-remote@1.6
 music-widget@1.28
-musicbrainz-picard@2.13.2
+musicbrainz-picard@2.13.3
 musictube@2.0.1
 musikcube@3.0.4
 mussh@1.0
@@ -9592,7 +9594,7 @@ mutesync@6.0.0
 mutt@2.2.13
 muyu@1.5.1,43
 muzzle@1.9,426
-mvfst@2025.02.10.00
+mvfst@2025.02.17.00
 mvnvm@1.0.29
 mvt@2.6.0
 mvtools@24
@@ -9691,7 +9693,7 @@ navicat-premium@17.1.9
 navidrome@0.54.4
 navigraph-charts@8.38.1
 navigraph-simlink@1.1.34.2212
-nb@7.16.0
+nb@7.16.1
 nbdime@4.0.2
 nbimg@1.2.1
 nbsdgames@5
@@ -9701,7 +9703,7 @@ ncdc@1.24.1
 ncdu@2.7
 ncftp@3.2.7
 ncmdump@1.2.1
-ncmpc@0.51
+ncmpc@0.52
 ncmpcpp@0.10.1
 ncnn@20241226
 nco@5.3.2
@@ -9735,7 +9737,7 @@ neohtop@1.1.2
 neomutt@20250113
 neon@0.34.0
 neonctl@2.9.0
-neosync@0.5.20
+neosync@0.5.23
 neovide@0.14.0
 neovide@0.14.0
 neovim-qt@0.2.19
@@ -9793,7 +9795,7 @@ nexonplug@latest
 next@2.052
 nextcloud-vfs@3.15.3
 nextcloud@3.15.3
-nextdns@1.44.6
+nextdns@1.45.0
 nexttrace@1.3.7
 nexus@3.38.1-01
 nfcutils@0.3.2
@@ -9857,7 +9859,7 @@ node@18@18.20.6
 node@20@20.18.3
 node@22@22.14.0
 node@23.7.0
-node_exporter@1.8.2
+node_exporter@1.9.0
 nodebox@3.0.52
 nodebrew@1.2.0
 nodeclipse@2015.7,20150706
@@ -9875,7 +9877,7 @@ nordic-nrf-command-line-tools@10.24.2
 nordlayer@3.5.5
 nordlocker@4.26.1
 nordpass@5.27.12
-nordvpn@8.34.0
+nordvpn@8.34.1
 norm@1.5.9
 normalize@0.7.7
 northern-softworks-cache-cleaner@20.3
@@ -9972,7 +9974,7 @@ nushell@0.102.0
 nuspell@5.1.6
 nut@2.8.2
 nutcracker@0.5.0
-nutstore@6.3.9
+nutstore@6.4.0
 nuttcp@8.2.2
 nuvie@0.5
 nuxeo@11.4.42
@@ -10044,7 +10046,7 @@ octomap@1.10.0
 octomouse@1.7
 octosql@0.13.0
 odbc-manager@1.0.23
-odbc2parquet@7.0.1
+odbc2parquet@7.0.2
 ode@0.16.6
 odin@2025-02
 odo-dev@3.16.1
@@ -10116,7 +10118,7 @@ onlykey-agent@1.1.15
 onlyoffice@8.3.0
 onnx@1.17.0
 onnxruntime@1.20.2
-ontime@3.11.0
+ontime@3.11.1
 onyx@4.6.2
 oolite@1.90
 ooniprobe@3.24.0
@@ -10237,7 +10239,7 @@ opensc@0.26.1
 opensc@0.26.1
 opensca-cli@3.0.6
 openscad@2021.01
-openscad@snapshot@2025.02.16
+openscad@snapshot@2025.02.18
 opensearch-dashboards@2.18.0
 opensearch@2.19.0
 opensesame@4.0.24
@@ -10279,7 +10281,7 @@ opera-mobile-emulator@12.1
 opera-neon@1.0.2531.0,2531.0
 opera@117.0.5408.32
 opera@beta@117.0.5408.27
-opera@developer@118.0.5439.0
+opera@developer@118.0.5446.0
 operadriver@131.0.6778.86
 operator-sdk@1.39.1
 operator@1.7.1
@@ -10306,7 +10308,7 @@ orbiton@2.68.7
 orbstack@1.10.0_19021
 orbuculum@2.2.0
 orc-tools@2.1.0
-orc@0.4.40
+orc@0.4.41
 orca@1.3.1
 orcania@2.3.3
 orcaslicer@2.2.0
@@ -10324,7 +10326,7 @@ orka@2.4.0
 ormolu@0.8.0.0
 orocos-kdl@1.5.1
 orogene@0.3.34
-ortp@5.3.104
+ortp@5.3.105
 ory-hydra@2.3.0
 oryoki@0.2.2
 osc-cli@1.11.0
@@ -10498,7 +10500,7 @@ parquet-cli@1.15.0
 parrot@8.1.0
 parse@3.0.5
 parsec@150-97c
-parsedmarc@8.18.0
+parsedmarc@8.18.1
 parsehub@2.4.41
 parsify@2.0.1
 particle-dev@1.19.0
@@ -10520,7 +10522,7 @@ patch-package@8.0.0
 patchelf@0.18.0
 patchutils@0.4.2
 patchwork@3.18.1
-path-finder@2183
+path-finder@2184
 pathephone@2.2.1
 paulxstretch@1.6.0
 pawk@0.8.1
@@ -10574,6 +10576,7 @@ pdfextractor@1.5
 pdfgrep@2.2.0
 pdfify@4.0,400
 pdfkey-pro@4.5.0
+pdfly@0.4.0
 pdfpc@4.7.0
 pdfpen@13.1
 pdfpenpro@12.2.3
@@ -10688,8 +10691,8 @@ phpmd@2.15.0
 phpmyadmin@5.2.2
 phpstan@2.1.5
 phpstorm@2024.3.3,243.24978.50
-phpunit@12.0.2
-phrase-cli@2.35.6
+phpunit@12.0.3
+phrase-cli@2.36.0
 phylum-cli@7.3.0
 physfs@3.2.0
 physics-101@9.2.2
@@ -10719,7 +10722,7 @@ pidof@0.1.4
 pie@0.6.0
 pieces-cli@1.10.0
 pieces-os@11.1.2
-pieces@3.3.7
+pieces@3.3.8
 piezo@1.9.5
 pig@0.17.0
 pigz@2.8
@@ -10743,7 +10746,7 @@ pingmenu@1.3,2
 pingnoo@2021.04.30-develop
 pingplotter@5.25.8
 pinocchio@3.4.0
-pinot@1.2.0
+pinot@1.3.0
 pint@0.70.0
 pinta@2.1.2
 pinwheel@1.3.6
@@ -10765,7 +10768,7 @@ piphero@1.2.0
 pipx@1.7.1
 pistache@0.4.26
 pit@0.1.0
-pitch@2.61.0,stable.4,7032115
+pitch@2.61.0,stable.5,7035152
 pitchperfect@2.15
 pius@3.0.0
 pivit@0.9.2
@@ -10792,7 +10795,7 @@ pkgdiff@1.8
 pkgx@2.3.1
 pkl@0.27.2
 pktanon@1.4.0
-pktriot@0.15.4
+pktriot@0.15.5
 pla@1.3
 plain-clip@2.5.2
 plan@0.9.1
@@ -10824,7 +10827,7 @@ plod@1.9
 plog@1.1.10
 plotdigitizer@2.6.11
 plotutils@2.6
-plover@4.0.0rc5
+plover@4.0.0
 plow@1.3.2
 plowshare@2.1.7
 plplot@5.15.0
@@ -10842,7 +10845,7 @@ pmd@7.10.0
 pmdmini@2.0.0
 pmix@5.0.6
 pms@0.42
-pmtiles@1.25.0
+pmtiles@1.25.1
 pnetcdf@1.14.0
 png++@0.2.10
 png2ico@2002-12-08
@@ -10852,7 +10855,7 @@ pngnq@1.1
 pngpaste@0.2.3
 pngquant@3.0.3
 pngyu@1.0.1
-pnpm@10.4.0
+pnpm@10.4.1
 pnpm@8@8.15.9
 pnpm@9@9.15.5
 po4a@0.73
@@ -10876,7 +10879,7 @@ podpisuj@5.7.83
 podsync@2.7.0
 poe@1.1.28
 poedit@3.5.2
-poetry@2.1.0
+poetry@2.1.1
 poi@10.9.2
 poke@4.2
 pokemon-reborn@19.5.0
@@ -10949,8 +10952,8 @@ postico@1@1.5.22,9592
 postico@2.1.2,9702
 posting@2.3.0
 postman-agent@0.4.36
-postman-cli@1.13.0
-postman@11.32.3
+postman-cli@1.13.1
+postman@11.33.0
 postman@canary@11.2.14-canary240621-0734
 posture-pal@1.3,19
 potrace@1.16
@@ -10983,7 +10986,7 @@ pref-setter@2.0
 preference-manager@4.5.4,4540
 preferencecleaner@2.0
 prefixsuffix@0.6.9
-preform@3.44.1,478_89000
+preform@3.44.2,480_89634
 prefs-editor@1.4.1
 premake@5.0.0-beta4
 prepros@7.26.0
@@ -11052,8 +11055,8 @@ projectm@3.1.12
 projector@1.1.0
 prolific-pl2303@2.2.5,20240808
 prometheus-cpp@1.3.0
-prometheus@3.1.0
-promptfoo@0.104.3
+prometheus@3.2.0
+promptfoo@0.104.4
 promtail@3.4.2
 pronotes@0.7.7
 pronterface@2.2.0
@@ -11065,7 +11068,7 @@ proselint@0.14.0
 prosys-opc-ua-browser@5.1.0,237
 protege@5.6.5
 proteinortho@6.3.4
-proto@0.46.0
+proto@0.46.1
 protobuf-c@1.5.1
 protobuf@21@21.12
 protobuf@29.3
@@ -11081,7 +11084,7 @@ protolint@0.53.0
 proton-drive@1.12.0
 proton-mail-bridge@3.17.0
 proton-mail@1.6.1
-proton-pass@1.29.2
+proton-pass@1.29.3
 protonmail-import-export@1.3.3
 protonvpn@4.8.0
 protopie@9.0.0
@@ -11098,7 +11101,7 @@ proxsuite@0.7.1
 proxy-audio-device@1.0.7
 proxychains-ng@4.17
 proxyfor@0.5.0
-proxygen@2025.02.10.00
+proxygen@2025.02.17.00
 proxyman@5.15.0,51500
 proxytunnel@1.12.2
 prqlc@0.13.3
@@ -11107,7 +11110,7 @@ prs@0.5.2
 prudent@29
 prusaslicer@2.9.0
 ps2eps@1.70
-psalm@6.6.0
+psalm@6.7.1
 psc-package@0.6.2
 pscale@0.221.0
 psftools@1.0.14
@@ -11165,7 +11168,7 @@ putmail@1.4
 putty@0.83
 puush@66
 puzzles@20241108
-puzzles@20250208
+puzzles@20250216
 pv@1.9.31
 pwgen@2.08
 pwnagetool@5.1.1
@@ -11306,7 +11309,7 @@ qmmp@2.2.3
 qmoji@1.3.1
 qobuz@7.2.0,129
 qodem@1.0.1
-qownnotes@25.2.5
+qownnotes@25.2.7
 qp@1.0.1
 qpdf@11.10.1
 qpid-proton@0.40.0
@@ -11388,7 +11391,7 @@ quiet-reader@0.41.0
 quiet@3.0.0
 quik@2.7.0.874
 quill@8.1.1
-quilt-installer@0.10.2
+quilt-installer@0.11.3
 quilt@0.68
 quip@8.65.0
 quit-all@1.3.3
@@ -11450,7 +11453,7 @@ rapidminer-studio@2025.0.0
 rapidweaver@9.3.4,21106
 rapidyaml@0.8.0
 raptor@2.0.16
-rar@7.01
+rar@7.10
 rargs@0.3.0
 rarian@0.8.6
 raspberry-pi-imager@1.9.0
@@ -11486,7 +11489,7 @@ rbenv-default-gems@1.0.0
 rbenv-gemset@0.5.10
 rbenv-vars@1.2.0
 rbenv@1.3.2
-rbspy@0.30.0
+rbspy@0.31.0
 rbtools@5.1.1
 rbw@1.13.2
 rc@1.7.4
@@ -11502,14 +11505,14 @@ rdiff-backup@2.2.6
 rdkit@2024.09.5
 re-flex@5.2.2
 re2@20240702
-re2c@4.0.2
+re2c@4.1
 react-native-cli@2.0.1
 react-native-debugger@0.14.0
 react-proto@1.0.0
 react-studio@1.8.14,426
 reactotron@3.7.6
 readdle-spark@3.20.5.98652
-reader@0.1.1223
+reader@0.1.1227
 readest@0.9.11
 readline@8.2.13
 readmoreading@1.1.43
@@ -11605,7 +11608,7 @@ rename@1.601
 renamer@6.2.0
 renameutils@0.12.0
 render@2.0.0
-renovate@39.171.0
+renovate@39.173.0
 renpy@8.3.4
 reop@2.1.1
 reorder-python-imports@3.14.0
@@ -11614,6 +11617,7 @@ repl@1.0.0
 replacicon@2.0.1,45
 replay@91.13.1,9124.3.18
 replaywebpage@2.2.5
+replicator@8.0.0
 replit@1.0.14
 replxx@0.0.4
 repo@2.51
@@ -11624,7 +11628,7 @@ repren@1.0.2
 reprepro@5.3.1
 reproc@14.2.5
 req@1.1.0
-reqable@2.31.3
+reqable@2.32.0
 requestly@1.8.1
 rescuetime@3.2.5.1
 reshape@0.7.0
@@ -11704,7 +11708,7 @@ riscv64-elf-gdb@16.2
 risor@1.7.0
 rive@0.8.2511
 river@0.5.0
-rivet@1.10.0
+rivet@1.10.1
 rize@1.5.4
 rizin@0.7.4
 rke@1.7.2
@@ -11755,7 +11759,7 @@ roku-remote-tool@4.0.5
 rolisteam@1.9.3
 roll@2.6.1
 rolldice@1.16
-rollup@4.34.7
+rollup@4.34.8
 rom-tools@0.274
 rome@0.24.0.65
 ronn-ng@0.10.1
@@ -11772,9 +11776,9 @@ rotki@1.37.1
 roundpie@1.5.1558
 roundup@0.0.6
 routeconverter@3.1
-routine@0.20.1
+routine@0.20.2
 rouvy@3.10.3
-rover@0.27.0
+rover@0.27.1
 rowanj-gitx@0.15,1964
 rowmote-helper@4.2.5
 roxctl@4.6.2
@@ -11799,7 +11803,7 @@ rslint@0.3.2
 rsnapshot@1.5.1
 rst-lint@1.4.0
 rstudio@2024.12.1,563
-rstudio@daily@2025.04.0-daily-298
+rstudio@daily@2025.04.0-daily-299
 rswift@7.8.0
 rsync-time-backup@1.1.5
 rsync@3.4.1
@@ -11844,7 +11848,7 @@ runway@0.19.2
 rure@1.11.1
 rush-parallel@0.6.0
 rush@2.4
-rust-analyzer@2025-02-10
+rust-analyzer@2025-02-17
 rust-parallel@1.18.1
 rust-script@0.35.0
 rust@1.84.1
@@ -11860,13 +11864,13 @@ rwts-pdfwriter@3.1a
 rxvt-unicode@9.31
 ry@0.5.2
 rye@0.43.0
-ryelang@0.0.34
+ryelang@0.0.35
 ryver@1.3.3
 rzip@2.1
 s-lang@2.3.3
 s-nail@14.9.25
 s-search@0.7.1
-s2geometry@0.11.1
+s2geometry@0.12.0
 s2n@1.5.12
 s3-backer@2.1.3
 s3cmd@2.4.0
@@ -11879,13 +11883,13 @@ s6@2.13.1.0
 sabaki@0.52.2
 sabnzbd@4.4.1
 sad@0.4.32
-saf-cli@1.4.18
+saf-cli@1.4.19
 safari-technology-preview@213,072-70799-20250212-e4b95c0a-6a45-4b1c-9979-6c7ba54fa453
 safe-exam-browser@3.4.1
 safe-rm@1.1.0
 safeincloud-password-manager@24.14.1,2414001
 safeint@3.0.28a
-safety@3.2.14
+safety@3.3.0
 sage@10.5,2.5.0
 sagittarius-scheme@0.9.12
 sail@0.10.9
@@ -11944,9 +11948,9 @@ scalingo@1.34.0
 scamper@20250106
 scap-workbench@1.2.1
 scapple@1.5
-scarb@2.9.2
+scarb@2.9.3
 scatter@12.1.1
-scc@3.4.0
+scc@3.5.0
 sccache@0.9.1
 scdoc@1.11.3
 scene-maestro@1.3.3
@@ -11966,14 +11970,14 @@ scikit-image@0.25.1
 scilab@2025.0.0
 scilla@1.3.1
 scip@9.2.1
-scipy@1.15.1
+scipy@1.15.2
 scm-manager@3.7.1
 scmpuff@0.5.0
 scnlib@4.0.1
 scons@4.8.1
 scoot@1.2
 scooter@0.2.3
-scorecard@5.1.0
+scorecard@5.1.1
 scotch@7.0.6
 scour@0.38.2
 scout@2.18.16
@@ -11991,11 +11995,11 @@ screenfetch@3.9.9
 screenflick@3.2.8
 screenflow@10.0.10
 screenfocus@1.1.1
-screenmemory@2.0.6
+screenmemory@2.0.8
 screenpipe@0.2.13
 screenresolution@1.6
 screens-assist@1.6,20081
-screens-connect@5.2.1,22788
+screens-connect@5.2.1,22790
 screens@4.12.16,1696599453
 scribus@1.6.3,1.6.3_1
 script-debugger@8.0.10-8A88
@@ -12023,7 +12027,7 @@ sdformatter@5.0.3
 sdl12-compat@1.2.68
 sdl2@2.32.0
 sdl2_gfx@1.0.4
-sdl2_image@2.8.4
+sdl2_image@2.8.5
 sdl2_mixer@2.8.1
 sdl2_net@2.2.0
 sdl2_sound@2.0.4
@@ -12031,8 +12035,6 @@ sdl2_ttf@2.24.0
 sdl3@3.2.4
 sdl3_image@3.2.0
 sdl_gfx@2.0.27
-sdl_net@1.2.8
-sdl_sound@1.0.3
 sdlpop@1.23
 sdm@21.96.0,44DEC916629D8F925150034594D299E2D58EE773
 sdns@1.4.0
@@ -12043,7 +12045,7 @@ seal@4.1.2
 seam@0.0.60
 seamonkey@2.53.20
 search-that-hash@0.2.8
-seaweedfs@3.84
+seaweedfs@3.85
 sec@2.9.3
 second-life-viewer@7.1.11.12363455226
 secp256k1@0.6.0
@@ -12083,12 +12085,12 @@ senpai@0.3.0
 sensei@1.5.14
 sensiblesidebuttons@1.0.6
 sentencepiece@0.2.0
-sentinel@0.29.0
+sentinel@0.30.0
 sentry-cli@2.41.1
 senuti@1.3.5
 seqkit@2.9.0
 seqtk@1.4
-sequel-ace@4.2.1,20085
+sequel-ace@5.0.0,20086
 sequel-pro@1.1.2
 sequential@2.1.2
 sequin@0.3.1
@@ -12272,7 +12274,7 @@ simple-tiles@0.6.2
 simple-web-server@1.2.15
 simpleclock@1.1
 simplefloatingclock@1.8
-simplemind@2.5.0,b3063
+simplemind@2.6.0,b3082
 simplenote@2.23.0
 simplesynth@1.1
 simpletex@0.2.7
@@ -12282,8 +12284,8 @@ simsim@1.4.6
 simutrans@124.3
 since@1.1
 sing-box@1.11.3
-singlebox@54.1.0
-singlecrystal@5.1.1
+singlebox@54.2.0
+singlecrystal@5.2.0
 singular@4.4.1
 singularity@1.8.9.8709
 sioyek@2.0.0
@@ -12308,7 +12310,7 @@ sizeup@1.7.4
 sizzy@72.2.0
 sjk@0.23
 sk@0.16.0
-skaffold@2.14.0
+skaffold@2.14.1
 skala-preview@2.0
 skate@1.0.0
 skeema@1.12.2
@@ -12334,10 +12336,10 @@ skype@preview@8.136.76.203
 sl@5.02
 slab@1.6.0
 slack-cli@2.33.0
-slack@4.42.117
+slack@4.42.120
 slack@beta@4.42.120
 slackcat@1.7.3
-slackdump@3.0.6
+slackdump@3.0.7
 slacknimate@1.1.0
 slashem@0.0.8E0F1
 sleef@3.8
@@ -12369,7 +12371,7 @@ slowhttptest@1.9.0
 slrn@1.0.3a
 slsa-verifier@2.7.0
 slugify@1.0.1
-slumber@2.5.0
+slumber@3.0.0
 slurm@0.4.4
 smake@2024-03-21
 smali@2.5.2
@@ -12424,7 +12426,7 @@ snip@2.0,5771
 snipaste@2.10.5
 snipy@1.0.3
 snobol4@2.3.2
-snort@3.6.3.0
+snort@3.7.0.0
 snow@20130616
 snowball@2.2.0
 snowflake-snowsql@1.3.3
@@ -12448,6 +12450,7 @@ sococo@6.12.2
 soduto@1.0.1
 sofa-server@1.5
 sofia-sip@1.13.17
+soft-serve@0.8.2
 softhsm@2.6.1
 softmaker-freeoffice@2024,1222
 softorino-youtube-converter@4.0.22
@@ -12520,7 +12523,7 @@ sourcetrail@2021.4.19
 sourcetree@4.2.11,271
 sourcetree@beta@4.2.11b21,270
 sox@14.4.2
-space-capsule@1.21
+space-capsule@1.22
 space-saver@0.6
 spacedrive@0.4.2
 spaceid@1.4
@@ -12667,7 +12670,7 @@ squash@3.3.0,913
 squashfs@4.6.1
 squashfuse@0.5.2
 squeak@6.0,22148
-squealer@1.2.10
+squealer@1.2.11
 squid@6.13
 squidman@4.2
 squiid@1.2.2
@@ -12771,7 +12774,7 @@ stepci@2.8.2
 stepmania@5.0.12
 stern@1.32.0
 steveschow-gfxcardstatus@2.4.4i
-stgit@2.5.1
+stgit@2.5.2
 stk@5.0.1
 stlink@1.8.0
 stm32flash@0.7
@@ -12790,7 +12793,7 @@ stow@2.4.1
 stp@2.3.4
 strace@6.13
 stratoshark@0.9.0
-stratoshark@dev@0.9.0,214,0a8f2e754119
+stratoshark@dev@0.9.0,225,a039cf03b2dd
 strawberry-wallpaper@1.4.2
 streamlabs@1.17.2
 streamlink-twitch-gui@2.5.3
@@ -12813,7 +12816,7 @@ strongvpn@2.4.4,126629
 structuredlogviewer@2.2.441
 structurizr-cli@2024.12.07
 stubby@0.4.3
-studio-3t@2025.2.0
+studio-3t@2025.3.0
 studiolinkstandalone@21.07.0
 stuffbin@1.3.0
 stunnel@5.74
@@ -12833,7 +12836,7 @@ sublime-merge@dev@2101
 sublime-text@4192
 sublime-text@dev@4191
 subliminal@2.2.1
-submariner@3.3
+submariner@3.3.1
 subnetcalc@2.6.2
 subsurface@6.0.5299
 subsync@0.17.0
@@ -12894,7 +12897,7 @@ swagger-codegen@2@2.4.44
 swagger-codegen@3.0.67
 swagger2markup-cli@1.3.3
 swaks@20240103.0
-swc@1.10.16
+swc@1.10.17
 swctl@0.14.0
 sweet-home3d@7.5
 swfmill@0.3.6
@@ -12938,7 +12941,7 @@ syck@0.70
 syft@1.19.0
 sylpheed@3.7.0
 symboliclinker@2.2
-symengine@0.13.0
+symengine@0.14.0
 symfony-cli@5.10.9
 symlinks@1.4.3
 synalyze-it-pro@1.32
@@ -12958,7 +12961,7 @@ synfig@1.5.3
 synfigstudio@1.4.5,2024.05.19,f4b8d
 synology-chat@1.2.3,0232
 synology-cloud-station-backup@4.3.3,4469
-synology-drive@3.5.1,16102
+synology-drive@3.5.2,16110
 synology-image-assistant@1.0.2-56
 synology-note-station-client@2.2.5,804
 synology-photo-station-uploader@1.4.6,098
@@ -12999,7 +13002,7 @@ tabtopus@4.2.5
 tabula@1.2.1
 tabulate@1.5
 taccy@1.15,2023.06
-tach@0.25.5
+tach@0.25.6
 tachidesk-sorayomi@0.6.1
 tad@0.14.0
 tag@0.10
@@ -13013,7 +13016,7 @@ tailor@0.12.0
 tailscale@1.80.2
 tailscale@1.80.2
 tailspin@4.0.0
-tailwindcss-language-server@0.14.4
+tailwindcss-language-server@0.14.5
 tailwindcss@4.0.6
 takt@0.310
 taktuk@3.7.7
@@ -13110,7 +13113,7 @@ teleport-connect@17.2.7
 teleport@17.2.7
 teleport@17.2.7
 television@0.10.6
-tella@1.41
+tella@1.42
 teller@2.0.7
 telnet@303.141.1
 telnetd@303.141.1
@@ -13129,7 +13132,7 @@ temurin@8@8,442,06
 tenable-nessus-agent@10.8.2,24922
 tencent-docs@3.9.7
 tencent-lemon@5.1.10
-tencent-meeting@3.30.30.419,fbaf17b9b8f4a75df6eda3da8a01a573
+tencent-meeting@3.31.2.431,3866bd6756af079a0ee3d555c0d6feff
 tendermint@0.35.9
 tenere@0.11.2
 tengo@2.17.0
@@ -13149,7 +13152,7 @@ terminator@2.1.4
 terminology@0.1
 termius@9.14.0
 termius@beta@9.14.0
-termora@1.0.7
+termora@1.0.8
 termrec@0.19
 termscp@0.16.1
 termshark@2.4.0
@@ -13172,7 +13175,7 @@ terragrunt@0.73.6
 terrahash@0.1.0
 terrahelp@0.7.5
 terrahub@0.5.9
-terramaid@2.1.0
+terramaid@2.2.0
 terramate@0.11.9
 terrapin-scanner@1.1.3
 terrascan@1.19.9
@@ -13260,7 +13263,7 @@ thinlinc-client@4.18.0_3768
 thonny-xxl@3.3.13
 thonny@4.1.7
 thor@1.5.16
-thorium@3.0.0
+thorium@3.1.0
 thors-mongo@6.0.06
 thrax@1.3.9
 threads@2.3.0
@@ -13269,7 +13272,7 @@ threatcl@0.2.2
 three-body@0.6.5
 threema-work@1.2.47
 threema@1.2.47
-threema@beta@2.0-beta47
+threema@beta@2.0-beta48
 threemux@1.1.0
 thrift@0.21.0
 thriftgo@0.3.19
@@ -13291,7 +13294,7 @@ ticktick@6.2.00,402
 tidal@2.38.5
 tiddly@0.0.20
 tidelift@1.14.0
-tidgi@0.12.0
+tidgi@0.12.0-fix
 tidy-html5@5.8.0
 tidy-viewer@1.5.2
 tiff2png@0.92
@@ -13384,7 +13387,7 @@ tnef@1.4.18
 tnefs-enough@3.8
 tnftp@20230507
 tnftpd@20231001
-to-audio-converter@1.0.23,1294
+to-audio-converter@1.0.23,1296
 toast@0.47.7
 todesk@4.7.2.1
 todo-txt@2.13.0
@@ -13406,9 +13409,9 @@ toland-qlmarkdown@1.3.6
 tomatobar@3.5.0
 tomcat-native@2.0.8
 tomcat@10@10.1.35
-tomcat@11.0.3
+tomcat@11.0.4
 tomcat@8@8.5.100
-tomcat@9@9.0.99
+tomcat@9@9.0.100
 tomee-plume@10.0.0
 tomee-plus@10.0.0
 tomee-webprofile@10.0.0
@@ -13581,7 +13584,7 @@ turbovnc-viewer@3.1.4
 turtl@0.7.2.6-sqlite-fix
 tusk@0.23.0
 tut@2.0.1
-tuta-mail@267.250206.0
+tuta-mail@270.250214.0
 tuxera-ntfs@2024
 tuxguitar@1.6.6
 tv-browser@4.2.7
@@ -13603,7 +13606,7 @@ twonkyserver@8.5.2
 twoping@4.5.1
 twtxt@1.3.1
 twty@0.0.13
-txr@298
+txr@299
 txt2man@1.7.1
 txt2tags@3.9
 tygo@0.2.17
@@ -13791,7 +13794,7 @@ uutils-coreutils@0.0.29
 uutils-diffutils@0.4.2
 uutils-findutils@0.7.0
 uuu@1.5.182
-uv@0.6.0
+uv@0.6.1
 uvg266@0.8.1
 uvicorn@0.34.0
 uvtools@5.0.7
@@ -13823,7 +13826,7 @@ valkey@8.0.2
 valkyrie@2.6.0
 valley@1.0
 vallum@5.0.2
-vals@0.39.1
+vals@0.39.2
 vamiga@3.2
 vamp-plugin-sdk@2.10.0
 vanilla@2.1.1,59
@@ -13884,6 +13887,7 @@ veusz@3.6.2.1
 vexctl@0.3.0
 vezer@1.9.6,776v2
 vf@0.0.1
+vfkit@0.6.0
 vfox@0.6.0
 vfuse@2.2.6
 vgmstream@r1980
@@ -13933,7 +13937,7 @@ virtual-desktop-streamer@1.32.13
 virtual-ii@12.1.1
 virtualbox@6@6.1.50,161033
 virtualbox@7.1.6,167084
-virtualbox@beta@7.1.7-167481
+virtualbox@beta@7.1.7-167550
 virtualbuddy@1.7,132
 virtualbuddy@beta@2.0,203
 virtualc64@5.1.1
@@ -13959,7 +13963,7 @@ visp@3.6.0
 visual-paradigm-ce@17.2,20250123
 visual-paradigm@17.2,20250123
 visual-studio-code@1.97.2
-visual-studio-code@insiders@1.98.0-insider,1739509584559,44028decf1ca81a0cbf99a65ab72cca6735449f2
+visual-studio-code@insiders@1.98.0-insider,1739769048356,e20adc378e7bda18152984725c31d22cb4eaac17
 visual-studio@17.6.14.413,154dca6a-af92-456d-8874-9c7c27f0bd21,60bf4fe63620e88714aef690ec794226
 visual@1.27
 visualboyadvance-m@2.1.11
@@ -13977,13 +13981,13 @@ vivaldi@snapshot@7.2.3597.3
 vivid@0.10.1
 vivid@2.10.2
 viz@1.9
-vk-calls@1.38.27646
+vk-calls@1.38.28041
 vk-messenger@5.3.2,723
 vlang@0.4.9
 vlc-setup@3.70
 vlc-webplugin@3.0.4
 vlc@3.0.21
-vlc@nightly@4.0.0,20250216-0413,65bd6fd9
+vlc@nightly@4.0.0,20250218-0413,ca8a1dd2
 vlcstreamer@5.25
 vlmcsd@svn1113
 vmdktool@1.4
@@ -14089,7 +14093,7 @@ waltr-heic-converter@1.0.2,1537972843
 waltr-pro@4.0.118
 waltr@2.6.27
 wandio@4.2.6
-wangle@2025.02.10.00
+wangle@2025.02.17.00
 wannianli@2019-12-06
 waon@0.11
 wapm@0.5.9
@@ -14111,10 +14115,10 @@ wasmer@5.0.4
 wasmtime@29.0.1
 watch-sim@1.0.0
 watch@4.0.5
-watcher@0.13.4
+watcher@0.13.5
 watchexec@2.3.0
 watchfacestudio@1.7.13,1ee17ed8-231f-4b46-b857-f4c68a2dd4c8
-watchman@2025.02.10.00
+watchman@2025.02.17.00
 waterfox-classic@2022.11
 waterfox@6.5.4
 watson@2.1.0
@@ -14143,7 +14147,7 @@ weasis@4.5.1
 weasyprint@64.0
 weaver@1.1.6
 weaviate-cli@3.1.1
-weaviate@1.28.5
+weaviate@1.29.0
 web-ext@8.4.0
 webarchiver@0.13
 webcamoid@9.0.0
@@ -14171,7 +14175,7 @@ website-watchman@3.3.1
 websocat@1.14.0
 websocketd@0.4.1
 websocketpp@0.8.2
-webstorm@2024.3.2.1,243.23654.157
+webstorm@2024.3.3,243.24978.60
 webtorrent-cli@5.1.3
 webtorrent@0.24.0
 webull@8.10.0,8000100005
@@ -14196,7 +14200,8 @@ wewechat@1.1.7
 wey@0.3.7
 wezterm@20240203-110809,5046fc22
 wezterm@nightly@latest
-wgcf@2.2.24
+wfa2-lib@2.3.5
+wgcf@2.2.25
 wget2@2.2.0
 wget@1.25.0
 wgetpaste@2.34
@@ -14225,7 +14230,7 @@ whoozle-android-file-transfer@nightly@latest
 widelands@1.2.1
 widelands@1.2.1
 widgettoggler@1.2.0
-wifi-explorer-pro@3.6.9
+wifi-explorer-pro@3.6.10
 wifi-explorer@3.5.4
 wifi-password@0.1.0
 wifiman@1.1.0
@@ -14270,10 +14275,10 @@ wirouter_keyrec@1.1.2
 wiso-steuer-2022@29.15.4410-HF1
 wiso-steuer-2023@30.14.4490-HF1
 wiso-steuer-2024@31.12.4440-RC1
-wiso-steuer-2025@32.03.2120-RC1
+wiso-steuer-2025@32.04.2210-RC3
 witch@4.6.2
 with-readline@0.1.1
-witness@0.7.0
+witness@0.8.0
 wizcli@0.74.0
 wiznote@0.1.107
 wjoy@0.7.1
@@ -14305,7 +14310,7 @@ wordpresscom-studio@1.3.3
 wordpresscom@8.0.4
 wordservice@2.8.3
 workbench@1.0.9
-workflowy@4.0.2502140701
+workflowy@4.0.2502170929
 workman@1.0
 workplace-chat@202.0.0.1.225
 workspace-one-intelligent-hub@24.11
@@ -14391,7 +14396,7 @@ xbee-comm@1.5
 xbench@1.3
 xbitmaps@1.1.3
 xboard@4.9.1
-xbyak@7.23.1
+xbyak@7.24
 xc@0.8.5
 xca@2.8.0
 xcb-proto@1.17.0
@@ -14401,7 +14406,7 @@ xcb-util-keysyms@0.4.1
 xcb-util-renderutil@0.3.10
 xcb-util-wm@0.4.2
 xcb-util@0.4.1
-xcbeautify@2.25.0
+xcbeautify@2.25.1
 xcdiff@0.13.0
 xcenv@1.2.0
 xcinfo@1.0.3
@@ -14432,7 +14437,7 @@ xerces-c@3.3.0
 xeyes@1.3.0
 xfig@3.2.9a
 xgboost@2.1.4
-xh@0.23.1
+xh@0.24.0
 xiami@7.5.8,7058,30b52410ba8955c21df3c3555fa75f6c,a916a2565fc172a83bc0106f1f4c23d5
 xiaomi-cloud@3.0.2
 xidel@0.9.8
@@ -14565,7 +14570,7 @@ yconalyzer@1.0.4
 ydcv@0.7
 yder@1.4.20
 ydiff@1.4.2
-yealink-meeting@4.7.14,4160074ffd214b8e125358bbe77d3c8f
+yealink-meeting@4.7.16,9b3368dc5504d4943e16155fff9e7c37
 yed@3.25
 yellowdot@2.6
 yelp-tools@42.1
@@ -14591,7 +14596,7 @@ yo@5.1.0
 yoda@1.0.1
 yojimbo@4.6.3
 yor@0.1.199
-yorkie@0.5.8
+yorkie@0.6.0
 yosys@0.50
 you-get@0.4.1743
 youdaodict@11.1.4,1007
@@ -14608,7 +14613,7 @@ youtube-to-mp3@3.9.9.97
 youtubedr@2.10.2
 youtubeuploader@1.24.4
 youtype@0.7.3
-yozefu@0.0.7
+yozefu@0.0.8
 yq@4.45.1
 yt-dlp@2025.1.26
 yt-music@1.3.3
@@ -14652,7 +14657,7 @@ zeitgeist@2.3
 zelda-roth-se@1.2.1
 zellij@0.41.2
 zen-browser@1.7.6b
-zen-browser@twilight@1.7.7
+zen-browser@twilight@1.8
 zenbeats@3.1.8
 zenith@0.14.1
 zenity@4.0.5
@@ -14682,7 +14687,7 @@ zinit@3.13.1
 zint@2.14.0
 zip@3.0
 zipic@1.7.3
-zipkin@3.4.4
+zipkin@3.5.0
 zita-convolver@4.0.3
 zix@0.6.2
 zizmor@1.3.1
@@ -14703,15 +14708,15 @@ zoho-mail@1.6.5
 zoho-workdrive@2.7.48
 zola@0.20.0
 zookeeper@3.9.3
-zoom-for-it-admins@6.3.6.47101
+zoom-for-it-admins@6.3.10.49367
 zoom-m3-edit-and-play@1.1.2,2850
-zoom@6.3.6.47101
+zoom@6.3.10.49367
 zopfli@1.0.3
 zorba@3.1
 zork@1.0.3
 zoro@20240828
 zotero@7.0.11
-zotero@beta@7.1-beta.12,c51133f43
+zotero@beta@7.1-beta.13,fc3b7e0f8
 zoxide@0.9.7
 zpaq@7.15
 zpaqfranz@61.1
