@@ -1,0 +1,9 @@
+export ROOT="$(cd "$(dirname "${(%):-%x}")/.." && pwd)"
+export CODE="$ROOT/code"
+export BASE="$ROOT/db/index"
+export TMP="$ROOT/tmp"
+export FORMULA_FILE="$BASE/formula.txt"
+export FORMULA_TEMP="$TMP/formula_temp.txt"
+export FORMULA_JSON="$TMP/formula.json"
+export CASK_JSON="$TMP/cask.json"
+export DATE=$(date +%Y-%m-%d)

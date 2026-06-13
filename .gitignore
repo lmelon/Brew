@@ -1,0 +1,5 @@
+tmp/
+db/index/desc/
+.venv/
+.lego/
+.DS_Store
