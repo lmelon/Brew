@@ -1,5 +1,6 @@
 tmp/
 db/index/desc/
+db/index/delta/
 .venv/
 .lego/
 .DS_Store

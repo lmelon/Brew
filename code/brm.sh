@@ -11,6 +11,7 @@ Usage: brm <command> [options]
 Commands:
   snap              Snapshot current Homebrew formulae and casks
   info [options]    Compare snapshots and browse newly added packages
+  history [options] Browse snapshot deltas with diff preview
   search [query]    Search package descriptions (fzf)
   list              Browse installed packages (fzf)
   import-history    Import historical snapshots from dates.txt
@@ -21,6 +22,7 @@ Options:
 Examples:
   brm snap
   brm info -1
+  brm history
   brm search glow
   brm list
 EOF
@@ -40,6 +42,9 @@ case "$cmd" in
         ;;
     info)
         exec "$CODE/info.sh" "$@"
+        ;;
+    history)
+        exec "$CODE/history.sh" "$@"
         ;;
     search)
         exec "$CODE/search.sh" "$@"

@@ -7,6 +7,7 @@
 
 . "$(dirname "$0")/env.sh"
 . "$(dirname "$0")/git_lib.sh"
+. "$(dirname "$0")/info_lib.sh"
 
 WITH_VERSION=false
 DELTA_NUM=""
@@ -85,40 +86,8 @@ else
     fi
 fi
 
-if [[ "$WITH_VERSION" == "true" ]]; then
-    comm -13 "$START_TMP" "$END_TMP" | fzf --ansi \
-        --preview-window 'right:70%' \
-        --preview="$CODE/display.sh {}" \
-        --bind "ctrl-o:execute-silent($CODE/open_homepage.sh {})" \
-        --header 'ctrl-o: open homepage'
-else
-    START_NAMES=$(mktemp)
-    END_NAMES=$(mktemp)
-    NEW_NAMES=$(mktemp)
-    trap 'rm -f "$START_TMP" "$END_TMP" "$START_NAMES" "$END_NAMES" "$NEW_NAMES"' EXIT
-
-    sed 's/@[^@]*$//' "$START_TMP" | sort >"$START_NAMES"
-    sed 's/@[^@]*$//' "$END_TMP" | sort >"$END_NAMES"
-    comm -13 "$START_NAMES" "$END_NAMES" >"$NEW_NAMES"
-
-    awk '
-        BEGIN {
-            while ((getline name < "'"$NEW_NAMES"'") > 0) {
-                new_names[name] = 1
-            }
-            close("'"$NEW_NAMES"'")
-        }
-        {
-            entry = $0
-            name = entry
-            sub(/@[^@]*$/, "", name)
-            if (name in new_names) {
-                print entry
-            }
-        }
-    ' "$END_TMP" | fzf --ansi \
-        --preview-window 'right:70%' \
-        --preview="$CODE/display.sh {}" \
-        --bind "ctrl-o:execute-silent($CODE/open_homepage.sh {})" \
-        --header 'ctrl-o: open homepage'
-fi
+new_packages_between_files "$START_TMP" "$END_TMP" "$WITH_VERSION" | fzf --ansi \
+    --preview-window 'right:70%' \
+    --preview="$CODE/display.sh {}" \
+    --bind "ctrl-o:execute-silent($CODE/open_homepage.sh {})" \
+    --header 'ctrl-o: open homepage'
