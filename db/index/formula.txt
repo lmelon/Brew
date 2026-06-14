@@ -744,7 +744,7 @@ aws-sam-cli@1.162.1
 aws-sdk-cpp@1.11.825
 aws-shell@0.2.2
 aws-spiffe-workload-helper@0.0.5
-aws-sso-cli@2.2.4
+aws-sso-cli@2.2.5
 aws-sso-util@4.33.0
 aws-vault-binary@7.2.0
 aws-vault@7.12.1
@@ -753,7 +753,7 @@ aws2-wrap@1.4.0
 awscli-local@0.22.2
 awscli@1@1.45.20
 awscli@2.35.4
-awscurl@0.43
+awscurl@0.44
 awsdac@0.23
 awslogs@0.15.0
 awsume@4.5.5
@@ -1505,7 +1505,7 @@ castr@3.1.0
 castxml@0.7.0
 cataclysm@0.I
 catch@2.3
-catch2@3.15.0
+catch2@3.15.1
 catgirl@2.2a
 catimg@2.8.0
 catlight@3.9.1
@@ -1551,7 +1551,7 @@ cdebug@0.0.19
 cdecl@18.7.2
 cdi@2.6.2
 cdk@5.0-20260119
-cdk8s@2.207.21
+cdk8s@2.207.22
 cdktf@0.21.0
 cdlabelgen@4.3.0
 cdncheck@1.2.40
@@ -2487,7 +2487,7 @@ ddrescue@1.30
 deadbeef@nightly@latest
 deadbolt@2.1.1
 deadfinder@2.0.2
-deark@1.7.2
+deark@1.7.3
 debianutils@5.23.2
 debookee@8.2.0
 debugbreak@1.0
@@ -2820,7 +2820,7 @@ dotnet-sdk@10.0.301
 dotnet-sdk@8@8.0.422
 dotnet-sdk@9@9.0.315
 dotnet-sdk@preview@11.0.100-preview.5.26302.115
-dotnet@10.0.300
+dotnet@10.0.301
 dotnet@6@6.0.136
 dotnet@8@8.0.128
 dotnet@9@9.0.117
@@ -6373,7 +6373,7 @@ freeglut@3.8.0
 freeimage@3.18.0
 freeipmi@1.6.18
 freelens@1.9.0
-freelens@nightly@1.10.0-0-nightly-2026-06-13
+freelens@nightly@1.10.0-0-nightly-2026-06-14
 freeling@4.2.1
 freemind@1.0.1
 freenettray@2.2.0
@@ -6996,7 +6996,7 @@ goenv@3.1.4
 goffice@0.10.61
 gofumpt@0.10.0
 gog-galaxy@2.0.100.1
-gogcli@0.26.0
+gogcli@0.27.0
 gogs@0.14.3
 goimports@0.46.0
 gojq@0.12.19
@@ -7957,7 +7957,7 @@ jabba@0.15.0
 jabra-direct@8.1.14601
 jabref@5.15
 jack@1.9.22
-jackett@0.24.2057
+jackett@0.24.2066
 jadx@1.5.5
 jagex@2.3.0
 jags@4.3.2
@@ -8303,7 +8303,7 @@ keycombiner@0.8.0
 keycue@11.1.1
 keyd@2.6.0
 keydb@6.3.4
-keyguard@2.14.0,20260606.1
+keyguard@2.14.1,20260614.1
 keyman@18.0.248
 keymanager@4.7.0
 keymapp@1.3.7
@@ -9117,7 +9117,7 @@ libtirpc@1.3.7
 libtomcrypt@1.18.2
 libtommath@1.3.0
 libtool@2.5.4
-libtorrent-rakshasa@0.16.13
+libtorrent-rakshasa@0.16.14
 libtorrent-rasterbar@2.0.13
 libtpms@0.10.2
 libtrace@4.0.33
@@ -9316,7 +9316,7 @@ liviable@1b5,2024.01
 lizard-analyzer@1.23.0
 lizard@2.1
 lla@0.5.7
-llama.cpp@9620
+llama.cpp@9630
 llamabarn@0.31.1
 llamachat@1.2.0
 lld@19@19.1.7
@@ -9352,7 +9352,7 @@ lnk@0.9.1
 lo-rain@1.5.2
 loading@1.2.6
 loaf@2.0.9
-lobehub@2.2.3
+lobehub@2.2.4
 loc@0.4.1
 local@10.1.1,6939
 local@beta@10.1.1,6935
@@ -9835,7 +9835,7 @@ media-info@26.05
 mediaconch@25.04
 mediaelch@2.12.0,2024-10-13,80324653
 mediahuman-audio-converter@2.3.7
-mediahuman-youtube-downloader@3.9.20
+mediahuman-youtube-downloader@3.9.21
 mediainfo@26.05
 mediainfoex@1.7.4
 mediamate@3.8.3,319
@@ -10079,7 +10079,7 @@ mirai@0.3.9
 miro@0.11.144
 mirrordisplays@1.2
 miruo@0.9.6b
-mise@2026.6.6
+mise@2026.6.7
 mission-control-plus@1.24
 missive@11.29.0
 mist-cli@2.2
@@ -10915,7 +10915,7 @@ offset-explorer@4.0
 ogdesign-eagle@4.0,23
 oggz@1.1.3
 ogmtools@1.5
-oh-my-agent@9.1.1
+oh-my-agent@9.3.1
 oh-my-posh@29.15.1
 oha@1.14.0
 ohcount@4.0.0
@@ -11622,7 +11622,7 @@ phylum-cli@7.5.0
 physfs@3.2.0
 physics-101@9.2.2
 physunits@1.4.0
-pi-coding-agent@0.79.2
+pi-coding-agent@0.79.3
 pia@3.0.3
 pianobar@2024.12.21
 pianod@420
@@ -12172,7 +12172,7 @@ pyenv-virtualenvwrapper@20140609
 pyenv@2.7.2
 pyfa@2.67.0
 pyflow@0.3.1
-pygit2@1.19.2
+pygit2@1.19.3
 pygitup@2.4.0
 pygments@2.20.0
 pygobject3@3.56.3
@@ -12831,7 +12831,7 @@ rolesanywhere-credential-helper@1.8.4
 rolisteam@1.9.3
 roll@2.7.0
 rolldice@1.16
-rollup@4.61.1
+rollup@4.62.0
 rom-tools@0.288
 ronn-ng@0.10.1
 ronn@0.7.3
@@ -12893,7 +12893,7 @@ rtk@0.42.4
 rtl_433@25.12
 rtmidi@6.0.0
 rtmpdump@2.6
-rtorrent@0.16.13
+rtorrent@0.16.14
 rtptools@1.22
 rttr@0.9.6
 rubberband@4.0.0
@@ -13030,7 +13030,7 @@ sbcl@2.6.5
 sbjson@5.0.4
 sblim-sfcc@2.2.8
 sbom-tool@4.1.11
-sbt@1.12.11
+sbt@1.12.12
 sbtenv@0.0.24
 sbuild@0.7.7
 sby@0.66
@@ -13447,7 +13447,7 @@ sketch@beta@2026.2,230966
 sketchup@2026.2.242.76
 ski@6.16
 skills@1.5.11
-skillshare@0.20.14
+skillshare@0.20.15
 skim@1.7.15
 skinny@4.0.1
 skint@1.09,2025.09
@@ -14006,7 +14006,7 @@ sugarjar@3.0.0
 sui@1.73.0
 suil@0.10.26
 suite-sparse@7.12.2
-summarize@0.17.3
+summarize@0.18.1
 sundials@7.7.0
 sunlogincontrol@6.6.1.28025
 sunsama@3.4.7,260603582h9hybp
@@ -15369,7 +15369,7 @@ vttest@20251205
 vtzero@1.2.0
 vu@1.2,6,1523016199
 vue-cli@5.0.8
-vue-language-server@3.3.4
+vue-language-server@3.3.5
 vuescan@9.8.55
 vulcain@1.4.1
 vulkan-extensionlayer@1.4.350.0
@@ -16083,7 +16083,7 @@ zoom@7.0.5.81138
 zopfli@1.0.3
 zork@1.0.3
 zoro@20240828
-zot@0.2.30
+zot@0.2.31
 zotero@9.0.4
 zotero@beta@10.0-beta.7,982c00aaf
 zoxide@0.9.9
