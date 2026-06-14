@@ -3,7 +3,7 @@
 # Preview URLs: Cmd+Shift+click in Ghostty, or press ctrl-o to open homepage
 # Usage: ./info.sh [OPTIONS]
 #   --with-version, -v: Compare including version numbers (default: compare by name only)
-#   -N: Compare delta N (e.g., -1 = last two dates, -2 = previous delta, etc.)
+#   -N: Compare delta N (e.g., -1 = last two versions, -2 = previous delta, etc.)
 
 . "$(dirname "$0")/env.sh"
 . "$(dirname "$0")/git_lib.sh"
@@ -23,27 +23,27 @@ for arg in "$@"; do
 done
 
 if [[ -n "$DELTA_NUM" ]]; then
-    DATES=($(list_snapshot_dates | sort -r))
-    NUM_DATES=${#DATES[@]}
+    COMMITS=($(list_snapshot_commits))
+    NUM_COMMITS=${#COMMITS[@]}
 
-    if [[ $NUM_DATES -lt 2 ]]; then
-        echo "Error: Need at least 2 snapshot dates in git history" >&2
+    if [[ $NUM_COMMITS -lt 2 ]]; then
+        echo "Error: Need at least 2 snapshots in git history" >&2
         exit 1
     fi
 
     END_INDEX=$DELTA_NUM
     START_INDEX=$((DELTA_NUM + 1))
 
-    if [[ $START_INDEX -gt $NUM_DATES ]] || [[ $END_INDEX -gt $NUM_DATES ]]; then
-        echo "Error: Not enough dates available. Delta -$DELTA_NUM requires at least $((DELTA_NUM + 1)) dates." >&2
+    if [[ $START_INDEX -gt $NUM_COMMITS ]] || [[ $END_INDEX -gt $NUM_COMMITS ]]; then
+        echo "Error: Not enough snapshots available. Delta -$DELTA_NUM requires at least $((DELTA_NUM + 1)) versions." >&2
         exit 1
     fi
 
-    START_DATE=${DATES[$START_INDEX]}
-    END_DATE=${DATES[$END_INDEX]}
+    START_COMMIT=${COMMITS[$START_INDEX]}
+    END_COMMIT=${COMMITS[$END_INDEX]}
 
-    if [[ -z "$START_DATE" ]] || [[ -z "$END_DATE" ]]; then
-        echo "Error: Invalid date selection. START_DATE='$START_DATE', END_DATE='$END_DATE'" >&2
+    if [[ -z "$START_COMMIT" ]] || [[ -z "$END_COMMIT" ]]; then
+        echo "Error: Invalid version selection." >&2
         exit 1
     fi
 else
@@ -63,14 +63,26 @@ START_TMP=$(mktemp)
 END_TMP=$(mktemp)
 trap 'rm -f "$START_TMP" "$END_TMP"' EXIT
 
-if ! snapshot_at_date "$START_DATE" >"$START_TMP"; then
-    echo "Error: No snapshot found for start date: $START_DATE" >&2
-    exit 1
-fi
+if [[ -n "$DELTA_NUM" ]]; then
+    if ! snapshot_at_commit "$START_COMMIT" >"$START_TMP"; then
+        echo "Error: No snapshot found for start version: $START_COMMIT" >&2
+        exit 1
+    fi
 
-if ! snapshot_at_date "$END_DATE" >"$END_TMP"; then
-    echo "Error: No snapshot found for end date: $END_DATE" >&2
-    exit 1
+    if ! snapshot_at_commit "$END_COMMIT" >"$END_TMP"; then
+        echo "Error: No snapshot found for end version: $END_COMMIT" >&2
+        exit 1
+    fi
+else
+    if ! snapshot_at_date "$START_DATE" >"$START_TMP"; then
+        echo "Error: No snapshot found for start date: $START_DATE" >&2
+        exit 1
+    fi
+
+    if ! snapshot_at_date "$END_DATE" >"$END_TMP"; then
+        echo "Error: No snapshot found for end date: $END_DATE" >&2
+        exit 1
+    fi
 fi
 
 if [[ "$WITH_VERSION" == "true" ]]; then
