@@ -6,4 +6,4 @@ export FORMULA_FILE="$BASE/formula.txt"
 export FORMULA_TEMP="$TMP/formula_temp.txt"
 export FORMULA_JSON="$TMP/formula.json"
 export CASK_JSON="$TMP/cask.json"
-export DATE=$(date +%Y-%m-%d)
+export DATE=$(date +%Y-%m-%dT%H:%M:%S%z)

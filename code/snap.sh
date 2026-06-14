@@ -27,7 +27,8 @@ if [[ "$NEW_MD5" != "$LATEST_MD5" ]]; then
     mv "$FORMULA_TEMP" "$FORMULA_FILE"
 
     git -C "$ROOT" add "$FORMULA_FILE"
-    git -C "$ROOT" commit -m "snapshot $DATE"
+    GIT_AUTHOR_DATE="$DATE" GIT_COMMITTER_DATE="$DATE" \
+        git -C "$ROOT" commit -m "snapshot $DATE"
 else
     echo "The file has not changed."
     rm "$FORMULA_TEMP"

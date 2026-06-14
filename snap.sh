@@ -1,2 +1,2 @@
 #!/bin/zsh
-exec "$(cd "$(dirname "$0")" && pwd)/code/snap.sh" "$@"
+exec "$(dirname "${0:A}")/code/snap.sh" "$@"

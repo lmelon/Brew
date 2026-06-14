@@ -3,8 +3,7 @@
 FORMULA_GIT_PATH="db/index/formula.txt"
 
 list_snapshot_dates() {
-    git -C "$ROOT" log --format=%cs --reverse -- "$FORMULA_GIT_PATH" \
-        | awk '!seen[$0]++'
+    git -C "$ROOT" log --format=%cI --reverse -- "$FORMULA_GIT_PATH"
 }
 
 list_snapshot_commits() {
@@ -19,7 +18,7 @@ snapshot_at_commit() {
 
 snapshot_hash_at_date() {
     local date="$1"
-    git -C "$ROOT" log -1 --format=%H --before="${date} 23:59:59" -- "$FORMULA_GIT_PATH"
+    git -C "$ROOT" log -1 --format=%H --before="$date" -- "$FORMULA_GIT_PATH"
 }
 
 snapshot_at_date() {
